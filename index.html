@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" data-i18n="meta.description" content="Between Code and Creativity — student portfolio" />
+  <title data-i18n="meta.title">Код пен шығармашылық арасында — портфолио</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <meta property="og:image" content="https://bolt.new/static/og_default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skipToContent">Негізгі мазмұнға өту</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#home" class="wordmark" data-i18n="header.wordmark">Код &amp; Шығармашылық</a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Негізгі навигация" data-i18n-attr="aria-label:a11y.mainNav">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link" data-i18n="nav.home">Басты бет</a></li>
+          <li><a href="#education" class="nav-link" data-i18n="nav.education">Білім</a></li>
+          <li><a href="#skills" class="nav-link" data-i18n="nav.skills">Дағдылар</a></li>
+          <li><a href="#projects" class="nav-link" data-i18n="nav.projects">Жобалар</a></li>
+          <li><a href="#achievements" class="nav-link" data-i18n="nav.achievements">Жетістіктер</a></li>
+          <li><a href="#creative" class="nav-link" data-i18n="nav.creative">Шығармашылық әлем</a></li>
+          <li><a href="#plans" class="nav-link" data-i18n="nav.plans">Жоспарлар</a></li>
+          <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Байланыс</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Тілді таңдау" data-i18n-attr="aria-label:a11y.langSwitch">
+          <button type="button" class="lang-btn" data-lang="kk" aria-pressed="true">ҚАЗ</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">РУС</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">ENG</button>
+        </div>
+
+        <button type="button" class="icon-btn theme-toggle" id="themeToggle"
+          aria-pressed="false" data-i18n-attr="aria-label:a11y.themeToggle" aria-label="Теманы ауыстыру">
+          <svg class="icon icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.2" />
+            <path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4 19 19M19 5l-1.6 1.6M6.6 17.4 5 19" />
+          </svg>
+          <svg class="icon icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" />
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn nav-toggle" id="navToggle" aria-expanded="false"
+          aria-controls="mainNav" data-i18n-attr="aria-label:a11y.menuToggle" aria-label="Мәзір">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 00 HOME / ABOUT -->
+    <section id="home" class="section hero" aria-labelledby="homeTitle">
+      <div class="section-inner hero-grid">
+        <div class="hero-text reveal">
+          <p class="kicker"><span class="sec-num" aria-hidden="true">00</span><span data-i18n="home.kicker">Кіріспе</span></p>
+          <h1 id="homeTitle" class="hero-title" data-i18n="home.title">Код пен шығармашылық арасында</h1>
+          <p class="hero-intro" data-i18n="home.intro">
+            Мен ақпараттық жүйелер, бағдарламалау және цифрлық өнермен қызығамын.
+            Технология мен шығармашылықты біріктіріп, мағыналы және өзіндік цифрлық өнімдер жасағанды ұнатамын.
+          </p>
+          <div class="cta-row">
+            <a href="#projects" class="btn btn-primary" data-i18n="home.ctaProjects">Жобаларды көру</a>
+            <a href="#contact" class="btn btn-ghost" data-i18n="home.ctaContact">Байланысқа шығу</a>
+          </div>
+          <p class="draft-note" data-i18n="home.draftNote">Ескерту: барлық деректер иесінің тексеруін талап ететін жобалық мазмұн.</p>
+        </div>
+
+        <div class="hero-art reveal" aria-hidden="true">
+          <svg class="hero-composition" viewBox="0 0 420 480" role="img">
+            <rect x="24" y="24" width="300" height="432" class="art-frame" />
+            <circle cx="300" cy="120" r="72" class="art-circle" />
+            <path d="M40 400 C 120 340, 180 420, 260 330 S 360 300, 396 250" class="art-line" />
+            <rect x="88" y="200" width="120" height="120" class="art-square" transform="rotate(12 148 260)" />
+            <path d="M96 96 h64 M96 120 h40" class="art-code" />
+            <circle cx="132" cy="352" r="6" class="art-dot" />
+            <circle cx="368" cy="396" r="4" class="art-dot" />
+            <path d="M40 60 q 30 -30 60 0" class="art-arc" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"><span></span></div>
+
+    <!-- 01 EDUCATION -->
+    <section id="education" class="section" aria-labelledby="educationTitle">
+      <div class="section-inner">
+        <p class="kicker"><span class="sec-num" aria-hidden="true">01</span><span data-i18n="education.kicker">Білім</span></p>
+        <h2 id="educationTitle" class="section-title" data-i18n="education.title">Оқу тарихым</h2>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <h3 data-i18n="education.uni.title">Жоғары білім — университет</h3>
+            <p class="entry-meta" data-i18n="education.uni.meta">Бакалавриат · Ақпараттық жүйелер бағдары</p>
+            <p class="entry-body" data-i18n="education.uni.body">
+              Ақпараттық жүйелер саласында оқуды жалғастыруда: бағдарламалау, бағдарламалық инженерия және деректермен жұмыс.
+            </p>
+            <p class="draft-tag" data-i18n="education.uni.pending">Нақты оқу орны, мерзімдер мен дәреже иемнен растауды күтуде.</p>
+          </li>
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <h3 data-i18n="education.prev.title">Алдыңғы білім</h3>
+            <p class="entry-meta" data-i18n="education.prev.meta">Жалпы орта білім</p>
+            <p class="entry-body" data-i18n="education.prev.body">
+              Техникалық және көркем пәндерге бейімделген негізгі білім, математика мен бағдарламалауға қызығушылықты қалыптастырды.
+            </p>
+            <p class="draft-tag" data-i18n="education.prev.pending">Нақты оқу орны мен мерзімдер иемнен растауды күтуде.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"><span></span></div>
+
+    <!-- 02 SKILLS -->
+    <section id="skills" class="section" aria-labelledby="skillsTitle">
+      <div class="section-inner skills-grid">
+        <div class="skills-col">
+          <p class="kicker"><span class="sec-num" aria-hidden="true">02</span><span data-i18n="skills.kicker">Дағдылар</span></p>
+          <h2 id="skillsTitle" class="section-title" data-i18n="skills.title">Құралдар мен бағыттар</h2>
+
+          <div class="skill-group reveal">
+            <h3 class="group-title" data-i18n="skills.technical.title">Техникалық дағдылар</h3>
+            <ul class="tag-list" role="list">
+              <li class="tag">C++</li>
+              <li class="tag">Python</li>
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+              <li class="tag">JavaScript</li>
+              <li class="tag">Git</li>
+            </ul>
+          </div>
+
+          <div class="skill-group reveal">
+            <h3 class="group-title" data-i18n="skills.creative.title">Шығармашылық дағдылар</h3>
+            <ul class="tag-list" role="list">
+              <li class="tag" data-i18n="skills.creative.illustration">Цифрлық иллюстрация</li>
+              <li class="tag" data-i18n="skills.creative.visualDesign">Визуалды дизайн</li>
+              <li class="tag" data-i18n="skills.creative.storytelling">Визуалды әңгіме</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="coursework-col reveal">
+          <h3 class="group-title" data-i18n="skills.coursework.title">Таңдалған оқу бағыттары</h3>
+          <ul class="course-list" role="list">
+            <li class="course-item">
+              <span class="course-index" aria-hidden="true">01</span>
+              <span data-i18n="skills.coursework.fundamentals">Бағдарламалау негіздері</span>
+            </li>
+            <li class="course-item">
+              <span class="course-index" aria-hidden="true">02</span>
+              <span data-i18n="skills.coursework.se">Бағдарламалық инженерия</span>
+            </li>
+            <li class="course-item">
+              <span class="course-index" aria-hidden="true">03</span>
+              <span data-i18n="skills.coursework.is">Ақпараттық жүйелер</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"><span></span></div>
+
+    <!-- 03 PROJECTS -->
+    <section id="projects" class="section" aria-labelledby="projectsTitle">
+      <div class="section-inner">
+        <p class="kicker"><span class="sec-num" aria-hidden="true">03</span><span data-i18n="projects.kicker">Жобалар</span></p>
+        <h2 id="projectsTitle" class="section-title" data-i18n="projects.title">Таңдалған жобалар</h2>
+
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="project-visual visual-ward" aria-hidden="true">
+              <div class="pv pv-ward"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+            </div>
+            <div class="project-body">
+              <div class="project-topline">
+                <h3>WARD 0</h3>
+                <span class="status-badge" data-i18n="projects.ward.status">Әзірлеуде</span>
+              </div>
+              <p data-i18n="projects.ward.desc">
+                Unity мен C# арқылы жасалған пиксель-арт психологиялық құпия ойын.
+                Кейіпкер қозғалысы, интерактивтік диалог және атмосфералық ортаны зерттейді.
+              </p>
+              <p class="tech-line"><span class="tech-label" data-i18n="projects.techLabel">Технологиялар:</span> Unity · C#</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual visual-campus" aria-hidden="true">
+              <div class="pv pv-campus"><span class="pv-row"></span><span class="pv-row short"></span><span class="pv-row"></span><span class="pv-row short"></span><span class="pv-check"></span></div>
+            </div>
+            <div class="project-body">
+              <h3 data-i18n="projects.campus.title">Зиялы қалаулық аудитория тексерушісі</h3>
+              <p data-i18n="projects.campus.desc">
+                Сабақ кестесінің ережелері мен автоматты тесттерге негізделген, кампус аудиторияларының бостығын тексретін академиялық веб-прототип.
+              </p>
+              <p class="tech-line"><span class="tech-label" data-i18n="projects.techLabel">Технологиялар:</span> React · TypeScript · Бағдарламалық инженерия</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual visual-ml" aria-hidden="true">
+              <div class="pv pv-ml">
+                <svg viewBox="0 0 200 120" role="img">
+                  <polyline points="10,100 50,72 90,84 130,44 190,20" class="ml-line" />
+                  <circle cx="50" cy="72" r="4" class="ml-dot" />
+                  <circle cx="90" cy="84" r="4" class="ml-dot" />
+                  <circle cx="130" cy="44" r="4" class="ml-dot" />
+                </svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 data-i18n="projects.ml.title">Студенттің үлгерімін болжау</h3>
+              <p class="team-badge" data-i18n="projects.ml.teamBadge">Топтық жоба</p>
+              <p data-i18n="projects.ml.desc">
+                Машиналық оқыту модельдерін студенттердің оқу үлгерімін болжау мақсатында зерттеген академиялық топтық жоба.
+              </p>
+              <p class="tech-line"><span class="tech-label" data-i18n="projects.techLabel">Технологиялар:</span> Python · Машиналық оқыту · Деректер талдауы</p>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual visual-illustration" aria-hidden="true">
+              <div class="pv pv-illu">
+                <svg viewBox="0 0 200 120" role="img">
+                  <path d="M40 95 Q 70 30 100 60 T 165 45" class="illu-a" />
+                  <circle cx="70" cy="85" r="18" class="illu-b" />
+                  <rect x="120" y="55" width="34" height="34" class="illu-c" transform="rotate(18 137 72)" />
+                </svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 data-i18n="projects.illu.title">Цифрлық иллюстрация портфолиосы</h3>
+              <p data-i18n="projects.illu.desc">
+                Цифрлық иллюстрация, кейіпкер дизайны және визуалды әңгіме төңірегіндегі шығармашылық жинақ.
+              </p>
+              <p class="tech-line"><span class="tech-label" data-i18n="projects.illu.toolsLabel">Құралдар:</span> Цифрлық өнер · Krita</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="draft-note" data-i18n="projects.draftNote">
+          Ескерту: жоба сипаттамалары жобалық мазмұн болып табылады және иемнен тексеруді қажет етеді. Уақытша абстрактілі визуалдар қолданылған, оларды кейін нақты скриншоттармен ауыстыруға болады.
+        </p>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"><span></span></div>
+
+    <!-- 04 ACHIEVEMENTS -->
+    <section id="achievements" class="section" aria-labelledby="achievementsTitle">
+      <div class="section-inner">
+        <p class="kicker"><span class="sec-num" aria-hidden="true">04</span><span data-i18n="achievements.kicker">Жетістіктер</span></p>
+        <h2 id="achievementsTitle" class="section-title" data-i18n="achievements.title">Жетістіктер мен белсенділік</h2>
+        <div class="empty-state reveal">
+          <p class="empty-title" data-i18n="achievements.empty.title">Расталған мәліметтер әзірге жоқ</p>
+          <p data-i18n="achievements.empty.body">
+            Бөлім расталған академиялық жетістіктер мен тыссызықтық белсенділіктерге арналған.
+            Ием растағаннан кейін олар осы жерге орналастырылады. Өтірік жетістіктер жарияланбайды.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"><span></span></div>
+
+    <!-- 05 CREATIVE WORLD -->
+    <section id="creative" class="section" aria-labelledby="creativeTitle">
+      <div class="section-inner">
+        <p class="kicker"><span class="sec-num" aria-hidden="true">05</span><span data-i18n="creative.kicker">Шығармашылық әлем</span></p>
+        <h2 id="creativeTitle" class="section-title" data-i18n="creative.title">Шығармашылық жағы</h2>
+        <p class="section-lead" data-i18n="creative.lead">
+          Технологиядан тыс қызығушылықтарым ойлауыма және көзқарасыма тікелей әсер етеді.
+        </p>
+
+        <div class="creative-grid">
+          <article class="creative-card reveal">
+            <div class="cc-visual cc-illu" aria-hidden="true">
+              <svg viewBox="0 0 160 100"><circle cx="55" cy="50" r="26" class="cc-a" /><path d="M85 70 Q110 30 140 55" class="cc-b" /></svg>
+            </div>
+            <h3 data-i18n="creative.illustration.title">Цифрлық иллюстрация</h3>
+            <p data-i18n="creative.illustration.body">Кейіпкер дизайны мен көрініс жасау — менің негізгі көркем тәжірибем.</p>
+          </article>
+          <article class="creative-card reveal">
+            <div class="cc-visual cc-story" aria-hidden="true">
+              <svg viewBox="0 0 160 100"><rect x="30" y="24" width="70" height="52" class="cc-a" /><path d="M100 40 46 40 M100 54 46 54 M100 68 66 68" class="cc-b" /></svg>
+            </div>
+            <h3 data-i18n="creative.storytelling.title">Визуалды әңгіме</h3>
+            <p data-i18n="creative.storytelling.body">Көркем және ойындық жобаларда атмосфераны сөзсіз жеткізуге тырысамын.</p>
+          </article>
+          <article class="creative-card reveal">
+            <div class="cc-visual cc-lit" aria-hidden="true">
+              <svg viewBox="0 0 160 100"><path d="M40 76 V30 q20 -8 38 0 v46 q-18 -8 -38 0 Z" class="cc-a" /><path d="M120 76 V30 q-20 -8 -38 0 v46 q18 -8 38 0 Z" class="cc-b" /></svg>
+            </div>
+            <h3 data-i18n="creative.literature.title">Әдебиет</h3>
+            <p data-i18n="creative.literature.body">Оқу мен әңгіме құрылымын түсіну — дизайныма тікелей әсер етеді.</p>
+          </article>
+          <article class="creative-card reveal">
+            <div class="cc-visual cc-music" aria-hidden="true">
+              <svg viewBox="0 0 160 100"><path d="M40 60 v-24 l50 -10 v24" class="cc-b" /><circle cx="34" cy="62" r="8" class="cc-a" /><circle cx="84" cy="52" r="8" class="cc-a" /></svg>
+            </div>
+            <h3 data-i18n="creative.music.title">Музыка</h3>
+            <p data-i18n="creative.music.body">Ритм және ырғақ — көркем де бағдарламалық жұмыстардағы шабыт көзі.</p>
+          </article>
+          <article class="creative-card reveal">
+            <div class="cc-visual cc-tech" aria-hidden="true">
+              <svg viewBox="0 0 160 100"><circle cx="80" cy="50" r="24" class="cc-b" /><circle cx="80" cy="50" r="10" class="cc-a" /><path d="M80 8 v14 M80 78 v14 M38 50 h14 M108 50 h14" class="cc-b" /></svg>
+            </div>
+            <h3 data-i18n="creative.emerging.title">Жаңа технологиялар</h3>
+            <p data-i18n="creative.emerging.body">Интерактивті медиа мен жаңа форматтардағы тәжірибелерді бақылап отырамын.</p>
+          </article>
+          <article class="creative-card gallery-placeholder reveal">
+            <div class="cc-visual" aria-hidden="true">
+              <div class="gallery-composition"><span></span><span></span><span></span><span></span></div>
+            </div>
+            <h3 data-i18n="creative.gallery.title">Өз жұмыстарымның галереясы</h3>
+            <p data-i18n="creative.gallery.body">Бұл орын болашақта өз түпнұсқалық көркем жұмыстарыммен толтырылады.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"><span></span></div>
+
+    <!-- 06 FUTURE PLANS -->
+    <section id="plans" class="section plans" aria-labelledby="plansTitle">
+      <div class="section-inner">
+        <p class="kicker"><span class="sec-num" aria-hidden="true">06</span><span data-i18n="plans.kicker">Жоспарлар</span></p>
+        <h2 id="plansTitle" class="section-title" data-i18n="plans.title">Алдағы уақыт</h2>
+        <blockquote class="plans-quote reveal">
+          <p data-i18n="plans.body">
+            Бағдарламалық инженерия мен креативтік дизайн дағдыларымды дамытып, мағыналы цифрлық өнімдер мен интерактивті тәжірибелер жасауды жоспарлаймын.
+          </p>
+        </blockquote>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"><span></span></div>
+
+    <!-- 07 CONTACT -->
+    <section id="contact" class="section" aria-labelledby="contactTitle">
+      <div class="section-inner contact-grid">
+        <div class="contact-info">
+          <p class="kicker"><span class="sec-num" aria-hidden="true">07</span><span data-i18n="contact.kicker">Байланыс</span></p>
+          <h2 id="contactTitle" class="section-title" data-i18n="contact.title">Хабарласу</h2>
+          <p class="contact-lead" data-i18n="contact.lead">
+            Сұрағыңыз, пікіріңіз немесе бірлескен жоба туралы айтқыңыз келсе — төмендегі пішінді толтырыңыз.
+          </p>
+          <div class="notice notice-info reveal" id="contactUnavailable" role="note">
+            <p data-i18n="contact.unavailable.title">Электрондық пошта арқылы байланыс әзірге қолжетімсіз.</p>
+            <p data-i18n="contact.unavailable.body">
+              Кәсіби пошта мекенжайы рұқсат етілгенше, пішін хабарлама дайындамайды және жеке байланыс деректері жарияланбайды.
+            </p>
+          </div>
+        </div>
+
+        <form id="contactForm" class="contact-form reveal" novalidate>
+          <div class="field">
+            <label for="cf-name" data-i18n="contact.form.nameLabel">Атыңыз</label>
+            <input type="text" id="cf-name" name="name" autocomplete="name" required
+              aria-describedby="cf-name-error" data-i18n-attr="placeholder:contact.form.namePlaceholder" placeholder="" />
+            <p class="field-error" id="cf-name-error" role="alert" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="cf-email" data-i18n="contact.form.emailLabel">Электрондық пошта</label>
+            <input type="email" id="cf-email" name="email" autocomplete="email" required
+              aria-describedby="cf-email-error" data-i18n-attr="placeholder:contact.form.emailPlaceholder" placeholder="" />
+            <p class="field-error" id="cf-email-error" role="alert" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="cf-message" data-i18n="contact.form.messageLabel">Хабарлама</label>
+            <textarea id="cf-message" name="message" rows="6" required
+              aria-describedby="cf-message-hint cf-message-error"
+              data-i18n-attr="placeholder:contact.form.messagePlaceholder" placeholder=""></textarea>
+            <p class="field-hint" id="cf-message-hint" data-i18n="contact.form.messageHint">Мәтін 20 мен 2000 таңба аралығында болуы керек.</p>
+            <p class="field-error" id="cf-message-error" role="alert" hidden></p>
+          </div>
+
+          <button type="submit" class="btn btn-primary" data-i18n="contact.form.submit">Хабарлама дайындау</button>
+        </form>
+      </div>
+
+      <div class="section-inner privacy-block">
+        <h3 class="group-title" data-i18n="privacy.title">Құпиялық туралы мәлімдеме</h3>
+        <ul class="privacy-list">
+          <li data-i18n="privacy.p1">Бұл сайт — академиялық және шығармашылық портфолио.</li>
+          <li data-i18n="privacy.p2">Сайт жарнамалық трекерді әдейі қолданбайды.</li>
+          <li data-i18n="privacy.p3">Байланыс пішінінің мәліметтері сайт дерекқорында сақталмайды.</li>
+          <li data-i18n="privacy.p4">Тіл және тема қалауылары тек сіздің құрылғыңызда сақталуы мүмкін.</li>
+          <li data-i18n="privacy.p5">Пішін тек электрондық пошта хабарламасын дайындайды.</li>
+          <li data-i18n="privacy.p6">Хабарламаға сезімтал жеке ақпаратты қоспаңыз.</li>
+          <li data-i18n="privacy.p7">Хостинг және пошта провайдерлері өз құпиялық саясаттарына сәйкес деректерді өңдеуі мүмкін.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="wordmark-sm" data-i18n="header.wordmark">Код &amp; Шығармашылық</span>
+      <p class="footer-copy" data-i18n="footer.copy">© 2026 · Академиялық жоба ретінде жасалған портфолио.</p>
+      <div class="footer-actions">
+        <a href="#privacy" class="footer-link" id="privacyLink" data-i18n="footer.privacyLink">Құпиялық мәлімдемесі</a>
+        <a href="#home" class="footer-link" id="backToTop" data-i18n="footer.backToTop">Жоғары</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
