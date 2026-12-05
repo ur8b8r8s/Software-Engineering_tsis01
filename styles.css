@@ -1221,3 +1221,8 @@ html.no-observer .reveal {
 
 /* When mobile nav is open */
 .main-nav.is-open { display: block; }
+
+/* Respect the hidden attribute for interactive elements */
+[hidden] {
+    display: none !important;
+}
