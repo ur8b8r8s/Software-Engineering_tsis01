@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" data-i18n="meta.education.html.description" content="Between Code and Creativity — student portfolio" />
+  <title data-i18n="meta.education.html.title">Код пен шығармашылық арасында — портфолио</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skipToContent">Негізгі мазмұнға өту</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="./index.html" class="wordmark" data-i18n="header.wordmark">Код &amp; Шығармашылық</a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Негізгі навигация" data-i18n-attr="aria-label:a11y.mainNav">
+        <ul class="nav-list">
+          <li><a href="./index.html" class="nav-link" data-i18n="nav.home" aria-current="page">Басты бет</a></li>
+          <li><a href="./education.html" class="nav-link" data-i18n="nav.education" aria-current="page">Білім</a></li>
+          <li><a href="./skills.html" class="nav-link" data-i18n="nav.skills">Дағдылар</a></li>
+          <li><a href="./projects.html" class="nav-link" data-i18n="nav.projects">Жобалар</a></li>
+          <li><a href="./achievements.html" class="nav-link" data-i18n="nav.achievements">Жетістіктер</a></li>
+          <li><a href="./creative.html" class="nav-link" data-i18n="nav.creative">Шығармашылық әлем</a></li>
+          <li><a href="./plans.html" class="nav-link" data-i18n="nav.plans">Жоспарлар</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Тілді таңдау" data-i18n-attr="aria-label:a11y.langSwitch">
+          <button type="button" class="lang-btn" data-lang="kk" aria-pressed="true">ҚАЗ</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">РУС</button>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">ENG</button>
+        </div>
+
+        <button type="button" class="icon-btn theme-toggle" id="themeToggle"
+          aria-pressed="false" data-i18n-attr="aria-label:a11y.themeToggle" aria-label="Теманы ауыстыру">
+          <svg class="icon icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.2" />
+            <path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4 19 19M19 5l-1.6 1.6M6.6 17.4 5 19" />
+          </svg>
+          <svg class="icon icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" />
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn nav-toggle" id="navToggle" aria-expanded="false"
+          aria-controls="mainNav" data-i18n-attr="aria-label:a11y.menuToggle" aria-label="Мәзір">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+  <main id="main">
+    <section class="section" aria-labelledby="educationTitle">
+      <div class="section-inner">
+        <p class="kicker"><span class="sec-num" aria-hidden="true">01</span><span data-i18n="education.kicker">Бөлім 01</span></p>
+        <h1 id="educationTitle" class="section-title" data-i18n="education.title">Білім жолым</h1>
+        <p class="section-lead" data-i18n="education.lead">Академиялық жол. Жазбаларды ашыңыз.</p>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <button type="button" class="expander-trigger" aria-expanded="false" aria-controls="edu-uni">
+              <span class="expander-heading">
+                <span data-i18n="education.uni.title">Жоғары білім — университет</span>
+                <span class="entry-meta" data-i18n="education.uni.meta">Бакалавриат · Ақпараттық жүйелер</span>
+              </span>
+              <span class="expander-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="expander-panel" id="edu-uni" hidden>
+              <p class="entry-body" data-i18n="education.uni.body">Ақпараттық жүйелер саласында білім.</p>
+              <p class="draft-tag" data-i18n="education.uni.pending">Растауды күтеді.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <button type="button" class="expander-trigger" aria-expanded="false" aria-controls="edu-prev">
+              <span class="expander-heading">
+                <span data-i18n="education.prev.title">Алдыңғы білім — мектеп</span>
+                <span class="entry-meta" data-i18n="education.prev.meta">Жалпы орта білім</span>
+              </span>
+              <span class="expander-chevron" aria-hidden="true"></span>
+            </button>
+            <div class="expander-panel" id="edu-prev" hidden>
+              <p class="entry-body" data-i18n="education.prev.body">Негізгі білім.</p>
+              <p class="draft-tag" data-i18n="education.prev.pending">Растауды күтеді.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col">
+        <span class="wordmark-sm" data-i18n="header.wordmark">Код &amp; Шығармашылық</span>
+        <p class="footer-copy" data-i18n="footer.copy">© 2026 · Академиялық жоба ретінде жасалған портфолио.</p>
+      </div>
+      <div class="footer-col footer-contact">
+        <span class="footer-title" data-i18n="footer.contactTitle">Байланыс</span>
+        <a class="footer-link footer-contact-link" id="contactEmailLink" href="mailto:" hidden
+          data-i18n="footer.contactLink">Пошта арқылы жазу</a>
+        <p class="footer-contact-notice" id="contactNotice" data-i18n="footer.contactNotice">
+          Пошта мекенжайы әзірге конфигурацияланбаған. Жеке байланыс деректері жарияланбайды.
+        </p>
+      </div>
+      <div class="footer-col footer-actions">
+        <a href="./index.html#privacy" class="footer-link" data-i18n="footer.privacyLink">Құпиялық мәлімдемесі</a>
+        <a href="#main" class="footer-link back-to-top" data-i18n="footer.backToTop">Жоғары</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="privacy" class="privacy-modal" hidden>
+    <div class="privacy-backdrop" data-privacy-close></div>
+    <div class="privacy-panel" role="dialog" aria-modal="true" aria-labelledby="privacyTitle">
+      <h2 id="privacyTitle" class="section-title-sm" data-i18n="privacy.title">Құпиялық туралы мәлімдеме</h2>
+      <ul class="privacy-list">
+        <li data-i18n="privacy.p1">Бұл сайт — академиялық және шығармашылық портфолио.</li>
+        <li data-i18n="privacy.p2">Сайт жарнамалық трекерді әдейі қолданбайды.</li>
+        <li data-i18n="privacy.p3">Сайтта байланыс пішіні жоқ, сондықтан келушілердің хабарламалары жиналмайды.</li>
+        <li data-i18n="privacy.p4">Тіл және тема қалауылары тек сіздің құрылғыңызда сақталуы мүмкін.</li>
+        <li data-i18n="privacy.p5">Электрондық пошта сілтемесі тек сіздің пошта бағдарламаңызды ашады.</li>
+        <li data-i18n="privacy.p6">Хабарламаға сезімтал жеке ақпаратты қоспаңыз.</li>
+        <li data-i18n="privacy.p7">Хостинг және пошта провайдерлері деректерді өз құпиялық саясаттарына сәйкес өңдеуі мүмкін.</li>
+      </ul>
+      <button type="button" class="btn btn-ghost privacy-close" data-privacy-close data-i18n="projects.detailsClose">Жабу</button>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

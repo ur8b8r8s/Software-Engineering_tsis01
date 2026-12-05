@@ -1,5 +1,6 @@
-/* app.js — portfolio behavior: theme, i18n, navigation, reveal, contact form.
-   No frameworks. All DOM writes use textContent except static attributes. */
+/* app.js — portfolio behavior shared by every page:
+   theme, i18n, mobile navigation, reveal, expanders, lightbox, footer contact,
+   privacy modal. No frameworks. DOM writes use textContent. */
 
 import './translations.js';
 
@@ -11,15 +12,11 @@ import './translations.js';
   var THEME_LIGHT = 'light';
   var THEME_DARK = 'dark';
 
-  /* Reputable professional recipient for the contact form mailto draft.
-     Empty string means email contact is NOT yet configured; the form will
-     explain this and never fabricate a recipient. Replace only with an
+  /* Professional recipient for the footer email link.
+     Empty string means email contact is NOT yet configured; pages then show
+     a non-interactive notice instead of a fake link. Replace only with an
      address explicitly approved by the site owner. */
   var CONTACT_RECIPIENT = '';
-
-  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-  var MSG_MIN = 20;
-  var MSG_MAX = 2000;
 
   var state = {
     lang: window.DEFAULT_LANG || 'kk',
@@ -33,7 +30,7 @@ import './translations.js';
       var value = window.localStorage.getItem(key);
       return typeof value === 'string' ? value : null;
     } catch (error) {
-      return null; // storage unavailable (private mode, blocked, etc.)
+      return null;
     }
   }
 
@@ -42,7 +39,7 @@ import './translations.js';
       window.localStorage.setItem(key, value);
       return true;
     } catch (error) {
-      return false; // unavailable storage is non-fatal by design
+      return false;
     }
   }
 
@@ -79,7 +76,8 @@ import './translations.js';
     }
 
     document.documentElement.lang = lang;
-    document.title = t('meta.title');
+    var titleEl = document.querySelector('title[data-i18n]');
+    if (titleEl) document.title = t(titleEl.getAttribute('data-i18n'));
 
     var buttons = document.querySelectorAll('.lang-btn');
     for (var k = 0; k < buttons.length; k += 1) {
@@ -91,7 +89,6 @@ import './translations.js';
     if (!isSupportedLang(lang)) return;
     applyLanguage(lang);
     if (persist) storageSet(STORAGE_KEY_LANG, lang);
-    validateFormLive(); // re-render any visible validation messages in new language
   }
 
   function initLanguage() {
@@ -123,7 +120,7 @@ import './translations.js';
     var stored = storageGet(STORAGE_KEY_THEME);
     var initial = stored === THEME_DARK || stored === THEME_LIGHT
       ? stored
-      : THEME_LIGHT; // explicit default when no valid preference exists
+      : THEME_LIGHT;
     applyTheme(initial);
   }
 
@@ -175,105 +172,165 @@ import './translations.js';
     items.forEach(function (item) { observer.observe(item); });
   }
 
-  /* ---------- Contact form ---------- */
+  /* ---------- Expand/collapse (education timeline + project details) ---------- */
 
-  function setFieldError(input, messageKey) {
-    var errorEl = document.getElementById(input.getAttribute('aria-describedby').split(' ')[0]);
-    if (!errorEl) return;
-    if (messageKey) {
-      errorEl.textContent = t(messageKey);
-      errorEl.hidden = false;
-      input.setAttribute('aria-invalid', 'true');
-    } else {
-      errorEl.textContent = '';
-      errorEl.hidden = true;
-      input.removeAttribute('aria-invalid');
+  function initExpanders() {
+    var triggers = document.querySelectorAll('.expander-trigger, .details-btn');
+    triggers.forEach(function (trigger) {
+      trigger.addEventListener('click', function () {
+        var panel = document.getElementById(trigger.getAttribute('aria-controls'));
+        if (!panel) return;
+        var open = trigger.getAttribute('aria-expanded') === 'true';
+        trigger.setAttribute('aria-expanded', open ? 'false' : 'true');
+        panel.hidden = open;
+        if (trigger.classList.contains('details-btn')) {
+          var labelKey = open ? 'projects.detailsBtn' : 'projects.detailsClose';
+          trigger.textContent = t(labelKey);
+        }
+      });
+    });
+  }
+
+  /* ---------- Creative gallery lightbox ---------- */
+
+  var LIGHTBOX_ART = [
+    '<circle cx="55" cy="55" r="30" class="cc-a" /><path d="M90 75 Q115 35 145 60" class="cc-b" />',
+    '<rect x="34" y="28" width="72" height="54" class="cc-a" /><path d="M106 44 46 44 M106 58 46 58 M106 72 70 72" class="cc-b" />',
+    '<circle cx="80" cy="55" r="26" class="cc-b" /><circle cx="80" cy="55" r="11" class="cc-a" /><path d="M80 14 v14 M80 82 v14 M39 55 h14 M107 55 h14" class="cc-b" />'
+  ];
+
+  var lightbox = {
+    root: null,
+    art: null,
+    caption: null,
+    triggerReturnFocus: null,
+    index: 0
+  };
+
+  function lightboxShow(index) {
+    if (!lightbox.art) return;
+    lightbox.index = (index + LIGHTBOX_ART.length) % LIGHTBOX_ART.length;
+    lightbox.art.innerHTML = LIGHTBOX_ART[lightbox.index]; // static internal markup only
+    var caption = t('creative.lightboxCaption');
+    if (lightbox.caption) lightbox.caption.textContent = caption;
+  }
+
+  function lightboxOpen(index) {
+    if (!lightbox.root) return;
+    lightboxShow(index);
+    lightbox.root.hidden = false;
+    var closeBtn = lightbox.root.querySelector('.lightbox-close');
+    if (closeBtn) closeBtn.focus();
+  }
+
+  function lightboxClose() {
+    if (!lightbox.root || lightbox.root.hidden) return;
+    lightbox.root.hidden = true;
+    if (lightbox.triggerReturnFocus) {
+      lightbox.triggerReturnFocus.focus();
+      lightbox.triggerReturnFocus = null;
     }
   }
 
-  function validateForm(showAll) {
-    var name = document.getElementById('cf-name');
-    var email = document.getElementById('cf-email');
-    var message = document.getElementById('cf-message');
-    if (!name || !email || !message) return false;
+  function initLightbox() {
+    lightbox.root = document.getElementById('lightbox');
+    if (!lightbox.root) return;
+    lightbox.art = lightbox.root.querySelector('.lightbox-art');
+    lightbox.caption = document.getElementById('lightboxCaption');
 
-    var valid = true;
+    var triggers = document.querySelectorAll('.gallery-trigger');
+    triggers.forEach(function (trigger) {
+      trigger.addEventListener('click', function () {
+        lightbox.triggerReturnFocus = trigger;
+        lightboxOpen(parseInt(trigger.getAttribute('data-gallery-index'), 10) || 0);
+      });
+    });
 
-    var nameOk = name.value.trim().length > 0;
-    if (showAll || name.value.trim().length > 0) setFieldError(name, nameOk ? null : 'contact.errors.nameRequired');
-    valid = valid && nameOk;
+    var closers = lightbox.root.querySelectorAll('[data-lightbox-close]');
+    closers.forEach(function (el) {
+      el.addEventListener('click', lightboxClose);
+    });
 
-    var emailValue = email.value.trim();
-    var emailOk = emailValue.length > 0;
-    var emailFormatOk = emailOk && EMAIL_RE.test(emailValue);
-    if (showAll || emailValue.length > 0) {
-      setFieldError(email, emailOk ? (emailFormatOk ? null : 'contact.errors.emailInvalid') : 'contact.errors.emailRequired');
-    }
-    valid = valid && emailOk && emailFormatOk;
+    var prev = document.getElementById('lightboxPrev');
+    var next = document.getElementById('lightboxNext');
+    if (prev) prev.addEventListener('click', function () { lightboxShow(lightbox.index - 1); });
+    if (next) next.addEventListener('click', function () { lightboxShow(lightbox.index + 1); });
 
-    var len = message.value.length;
-    var messageOk = len >= MSG_MIN && len <= MSG_MAX;
-    if (showAll || len > 0) {
-      setFieldError(message, len === 0 ? 'contact.errors.messageRequired'
-        : (messageOk ? null : 'contact.errors.messageLength'));
-    }
-    valid = valid && messageOk;
-
-    return valid;
-  }
-
-  function validateFormLive() {
-    // After a language switch, refresh any already-visible errors.
-    var visible = document.querySelectorAll('.field-error:not([hidden])');
-    if (visible.length === 0) return;
-    validateForm(true);
-  }
-
-  function clearStatus(form) {
-    var existing = form.querySelector('.form-status');
-    if (existing) existing.remove();
-  }
-
-  function showStatus(form, key, ok) {
-    clearStatus(form);
-    var el = document.createElement('p');
-    el.className = 'form-status ' + (ok ? 'form-status-ok' : 'form-status-err');
-    el.setAttribute('role', 'status');
-    el.textContent = t(key);
-    form.appendChild(el);
-  }
-
-  function buildMailtoUrl(name, email, message) {
-    var subject = 'Portfolio contact — ' + name;
-    var body = message + '\n\n---\n' + name + '\n' + email;
-    return 'mailto:' + CONTACT_RECIPIENT +
-      '?subject=' + encodeURIComponent(subject) +
-      '&body=' + encodeURIComponent(body);
-  }
-
-  function initContactForm() {
-    var form = document.getElementById('contactForm');
-    if (!form) return;
-
-    form.addEventListener('submit', function (event) {
-      event.preventDefault();
-      clearStatus(form);
-
-      if (!validateForm(true)) return;
-
-      if (!CONTACT_RECIPIENT) {
-        showStatus(form, 'formStatus.notAvailable', false);
-        return;
+    document.addEventListener('keydown', function (event) {
+      if (lightbox.root.hidden) return;
+      if (event.key === 'Escape') lightboxClose();
+      if (event.key === 'ArrowLeft') lightboxShow(lightbox.index - 1);
+      if (event.key === 'ArrowRight') lightboxShow(lightbox.index + 1);
+      if (event.key === 'Tab') {
+        // keep focus inside the dialog
+        var focusables = lightbox.root.querySelectorAll('button');
+        var first = focusables[0];
+        var last = focusables[focusables.length - 1];
+        if (event.shiftKey && document.activeElement === first) { last.focus(); event.preventDefault(); }
+        else if (!event.shiftKey && document.activeElement === last) { first.focus(); event.preventDefault(); }
       }
+    });
+  }
 
-      var name = form.elements.name.value.trim();
-      var email = form.elements.email.value.trim();
-      var message = form.elements.message.value.trim();
+  /* ---------- Footer contact (mailto when configured) ---------- */
 
-      // Prepare a draft only; nothing is stored or sent automatically.
-      window.location.href = buildMailtoUrl(name, email, message);
-      showStatus(form, 'formStatus.draftReady', true);
-      form.reset();
+  function initFooterContact() {
+    var link = document.getElementById('contactEmailLink');
+    var notice = document.getElementById('contactNotice');
+    if (!link || !notice) return;
+
+    if (CONTACT_RECIPIENT) {
+      link.href = 'mailto:' + CONTACT_RECIPIENT;
+      link.hidden = false;
+      notice.hidden = true;
+    } else {
+      link.hidden = true;
+      notice.hidden = false;
+    }
+  }
+
+  /* ---------- Privacy modal ---------- */
+
+  var privacyReturnFocus = null;
+
+  function privacyOpen() {
+    var modal = document.getElementById('privacy');
+    if (!modal) return;
+    privacyReturnFocus = document.activeElement;
+    modal.hidden = false;
+    var closeBtn = modal.querySelector('.privacy-close');
+    if (closeBtn) closeBtn.focus();
+  }
+
+  function privacyClose() {
+    var modal = document.getElementById('privacy');
+    if (!modal || modal.hidden) return;
+    modal.hidden = true;
+    if (privacyReturnFocus) {
+      privacyReturnFocus.focus();
+      privacyReturnFocus = null;
+    }
+  }
+
+  function initPrivacy() {
+    var modal = document.getElementById('privacy');
+    if (!modal) return;
+
+    var link = document.querySelector('.footer-actions a[href*="#privacy"]');
+    if (link) {
+      link.addEventListener('click', function (event) {
+        event.preventDefault();
+        privacyOpen();
+      });
+    }
+
+    var closers = modal.querySelectorAll('[data-privacy-close]');
+    closers.forEach(function (el) {
+      el.addEventListener('click', privacyClose);
+    });
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') privacyClose();
     });
   }
 
@@ -284,7 +341,10 @@ import './translations.js';
     initLanguage();
     initMobileNav();
     initReveal();
-    initContactForm();
+    initExpanders();
+    initLightbox();
+    initFooterContact();
+    initPrivacy();
 
     var themeToggle = document.getElementById('themeToggle');
     if (themeToggle) {
@@ -301,12 +361,12 @@ import './translations.js';
       });
     }
 
-    var privacyLink = document.getElementById('privacyLink');
-    if (privacyLink) {
-      privacyLink.addEventListener('click', function (event) {
+    var backToTop = document.querySelector('.back-to-top');
+    if (backToTop) {
+      backToTop.addEventListener('click', function (event) {
         event.preventDefault();
-        var anchor = document.getElementById('contact');
-        if (anchor) anchor.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        var main = document.getElementById('main');
+        if (main) main.scrollIntoView({ behavior: 'smooth', block: 'start' });
       });
     }
   }
