@@ -1,203 +1,91 @@
 <!DOCTYPE html>
+
 <html lang="kk">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" data-i18n-attr="content:meta.creative.description" content="Цифрлық иллюстрация, визуалды әңгіме, әдебиет және жаңа технологиялар әлемі." />
-  <title data-i18n="meta.creative.title">Шығармашылық әлем — Код пен шығармашылық арасында</title>
-  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="./styles.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Өнер, әдебиет және технология арқылы қиялымды дамытып, өз әлемдерімді жасаймын." data-i18n-attr="content:meta.creative.description" name="description"/>
+<title data-i18n="meta.creative.title">Шығармашылық әлем</title>
+<link href="./assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="./styles.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&amp;family=Inter:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
 </head>
-
 <body>
-  <a class="skip-link" href="#main" data-i18n="a11y.skipToContent">Негізгі мазмұнға өту</a>
-
-  <header class="site-header" id="siteHeader">
-    <div class="header-inner">
-      <a href="./index.html" class="wordmark" data-i18n="header.wordmark">Код пен Шығармашылық</a>
-
-      <nav class="main-nav" id="mainNav" aria-label="Негізгі навигация" data-i18n-attr="aria-label:a11y.mainNav">
-        <ul class="nav-list">
-          <li><a href="./index.html" class="nav-link" data-i18n="nav.home">Басты бет</a></li>
-          <li><a href="./education.html" class="nav-link" data-i18n="nav.education">Білім</a></li>
-          <li><a href="./skills.html" class="nav-link" data-i18n="nav.skills">Дағдылар</a></li>
-          <li><a href="./projects.html" class="nav-link" data-i18n="nav.projects">Жобалар</a></li>
-          <li><a href="./achievements.html" class="nav-link" data-i18n="nav.achievements">Жетістіктер</a></li>
-          <li><a href="./creative.html" class="nav-link" data-i18n="nav.creative" aria-current="page">Шығармашылық әлем</a></li>
-          <li><a href="./plans.html" class="nav-link" data-i18n="nav.plans">Жоспарлар</a></li>
-        </ul>
-      </nav>
-
-      <div class="header-controls">
-        <div class="lang-switch" role="group" aria-label="Тілді таңдау" data-i18n-attr="aria-label:a11y.langSwitch">
-          <button type="button" class="lang-btn" data-lang="kk" aria-pressed="true">ҚАЗ</button>
-          <span class="lang-sep" aria-hidden="true">|</span>
-          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">РУС</button>
-          <span class="lang-sep" aria-hidden="true">|</span>
-          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">ENG</button>
-        </div>
-
-        <button type="button" class="icon-btn theme-toggle" id="themeToggle"
-          aria-pressed="false" data-i18n-attr="aria-label:a11y.themeToggle" aria-label="Теманы ауыстыру">
-          <svg class="icon icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-            stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4.2" />
-            <path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4 19 19M19 5l-1.6 1.6M6.6 17.4 5 19" />
-          </svg>
-          <svg class="icon icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-            stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" />
-          </svg>
-        </button>
-
-        <button type="button" class="icon-btn nav-toggle" id="navToggle" aria-expanded="false"
-          aria-controls="mainNav" data-i18n-attr="aria-label:a11y.menuToggle" aria-label="Мәзір">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
-            stroke-linecap="round" aria-hidden="true">
-            <path d="M4 7h16M4 12h16M4 17h16" />
-          </svg>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="section" aria-labelledby="creativeTitle">
-      <div class="section-inner">
-        <p class="kicker"><span class="sec-num" aria-hidden="true">05</span><span data-i18n="creative.kicker">Бөлім 05</span></p>
-        <h1 id="creativeTitle" class="section-title" data-i18n="creative.title">Шығармашылық әлем</h1>
-        <p class="section-lead" data-i18n="creative.lead">Цифрлық өнер, әңгіме және әдебиет — ойлауыма тікелей әсер ететін бағыттар.</p>
-
-        <h2 class="section-title-sm" data-i18n="creative.galleryTitle">Цифрлық өнер галереясы</h2>
-        <p class="draft-note" data-i18n="creative.galleryNote">Бұл абстрактілі композициялар — сайттың сәндік иллюстрациялары, менің жеке суреттерім емес.</p>
-
-        <div class="gallery-grid">
-          <figure class="gallery-item reveal">
-            <button type="button" class="gallery-trigger" data-gallery-index="0" data-i18n-attr="aria-label:creative.lightboxOpen" aria-label="Үлкейту">
-              <svg viewBox="0 0 160 110" role="img" aria-hidden="true">
-                <circle cx="55" cy="55" r="30" class="cc-a" />
-                <path d="M90 75 Q115 35 145 60" class="cc-b" />
-              </svg>
-            </button>
-            <figcaption data-i18n="creative.itemIllustration">Цифрлық иллюстрация</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <button type="button" class="gallery-trigger" data-gallery-index="1" data-i18n-attr="aria-label:creative.lightboxOpen" aria-label="Үлкейту">
-              <svg viewBox="0 0 160 110" role="img" aria-hidden="true">
-                <rect x="34" y="28" width="72" height="54" class="cc-a" />
-                <path d="M106 44 46 44 M106 58 46 58 M106 72 70 72" class="cc-b" />
-              </svg>
-            </button>
-            <figcaption data-i18n="creative.itemStorytelling">Визуалды әңгіме</figcaption>
-          </figure>
-          <figure class="gallery-item reveal">
-            <button type="button" class="gallery-trigger" data-gallery-index="2" data-i18n-attr="aria-label:creative.lightboxOpen" aria-label="Үлкейту">
-              <svg viewBox="0 0 160 110" role="img" aria-hidden="true">
-                <circle cx="80" cy="55" r="26" class="cc-b" />
-                <circle cx="80" cy="55" r="11" class="cc-a" />
-                <path d="M80 14 v14 M80 82 v14 M39 55 h14 M107 55 h14" class="cc-b" />
-              </svg>
-            </button>
-            <figcaption data-i18n="creative.itemEmerging">Жаңа технологиялар</figcaption>
-          </figure>
-        </div>
-
-        <div class="creative-grid">
-          <article class="creative-card reveal">
-            <h3 data-i18n="creative.itemIllustration">Цифрлық иллюстрация</h3>
-            <p data-i18n="creative.itemIllustrationBody">Кейіпкер дизайны мен көріністі құрастыру — менің негізгі көркем тәжірибем.</p>
-          </article>
-          <article class="creative-card reveal">
-            <h3 data-i18n="creative.itemStorytelling">Визуалды әңгіме</h3>
-            <p data-i18n="creative.itemStorytellingBody">Көркем және ойындық жобаларда атмосфераны көзбен жеткізуге тырысамын.</p>
-          </article>
-          <article class="creative-card reveal">
-            <h3 data-i18n="creative.itemEmerging">Жаңа технологиялар</h3>
-            <p data-i18n="creative.itemEmergingBody">Интерактивті медиа мен жаңа форматтардағы тәжірибелерді бақылап отырамын.</p>
-          </article>
-        </div>
-
-        <div class="divider" aria-hidden="true"><span></span></div>
-
-        <section class="literature" aria-labelledby="litTitle">
-          <h2 id="litTitle" class="section-title-sm" data-i18n="creative.litTitle">Сүйікті авторлар мен кітаптар</h2>
-          <p class="section-lead" data-i18n="creative.litLead">Менің сүйікті үш авторым және олардың шығармалары.</p>
-          <div class="lit-grid">
-            <article class="lit-card reveal">
-              <h3 data-i18n="creative.kafkaTitle">Франц Кафка</h3>
-              <p data-i18n="creative.kafkaBody">Сүйікті шығармам: «Құбылу».</p>
-<a class="footer-link" href="https://www.gutenberg.org/ebooks/5200" rel="noopener noreferrer" data-i18n="creative.bookLink">Кітап туралы</a>
-            </article>
-            <article class="lit-card reveal">
-              <h3 data-i18n="creative.dostoevskyTitle">Фёдор Достоевский</h3>
-              <p data-i18n="creative.dostoevskyBody">Сүйікті шығармам: «Қылмыс пен жаза».</p>
-<a class="footer-link" href="https://www.gutenberg.org/ebooks/2554" rel="noopener noreferrer" data-i18n="creative.bookLink">Кітап туралы</a>
-            </article>
-<article class="lit-card reveal"><h3 data-i18n="creative.orwellTitle">Джордж Оруэлл</h3><p data-i18n="creative.orwellBody">Сүйікті шығармам: «1984».</p><a class="footer-link" href="https://www.penguin.co.uk/books/441676/1984-by-orwell-george/9781784876555" rel="noopener noreferrer" data-i18n="creative.bookLink">Кітап туралы</a></article>
-          </div>
-          </section>
-      </div>
-    </section>
-
-    <div class="lightbox" id="lightbox" hidden>
-      <div class="lightbox-backdrop" data-lightbox-close></div>
-      <div class="lightbox-panel" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption">
-        <button type="button" class="icon-btn lightbox-close" data-lightbox-close data-i18n-attr="aria-label:creative.lightboxClose" aria-label="Жабу">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
-        </button>
-        <div class="lightbox-stage">
-          <svg class="lightbox-art" viewBox="0 0 160 110" role="img" aria-labelledby="lightboxCaption">
-            <circle cx="55" cy="55" r="30" class="cc-a" />
-            <path d="M90 75 Q115 35 145 60" class="cc-b" />
-          </svg>
-        </div>
-        <p id="lightboxCaption" data-i18n="creative.lightboxCaption">Абстрактілі композиция</p>
-        <div class="lightbox-nav">
-          <button type="button" class="btn btn-ghost" id="lightboxPrev" data-i18n="creative.lightboxPrev">Алдыңғы туынды</button>
-          <button type="button" class="btn btn-ghost" id="lightboxNext" data-i18n="creative.lightboxNext">Келесі туынды</button>
-        </div>
-      </div>
-    </div>
-  </main>
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <div class="footer-col">
-        <span class="wordmark-sm" data-i18n="header.wordmark">Код пен Шығармашылық</span>
-        <p class="footer-copy" data-i18n="footer.copy">© 2026 · Академиялық жоба ретінде жасалған портфолио.</p>
-      </div>
-      <div class="footer-col footer-contact">
-        <span class="footer-title" data-i18n="footer.contactTitle">Байланыс</span>
-        <a class="footer-link footer-contact-link" id="contactEmailLink" href="mailto:" hidden
-          data-i18n="footer.contactLink">Пошта арқылы жазу</a>
-        <p class="footer-contact-notice" id="contactNotice" data-i18n="footer.contactNotice">Жеке байланыс деректері ашық жарияланбайды. Академиялық байланыс университеттің ресми арналары арқылы жүргізіледі.</p>
-      </div>
-      <div class="footer-col footer-actions">
-        <a href="./index.html#privacy" class="footer-link" data-i18n="footer.privacyLink">Құпиялық мәлімдемесі</a>
-        <a href="#main" class="footer-link back-to-top" data-i18n="footer.backToTop">Жоғары</a>
-      </div>
-    </div>
-  </footer>
-
-  <div id="privacy" class="privacy-modal" hidden>
-    <div class="privacy-backdrop" data-privacy-close></div>
-    <div class="privacy-panel" role="dialog" aria-modal="true" aria-labelledby="privacyTitle">
-      <h2 id="privacyTitle" class="section-title-sm" data-i18n="privacy.title">Құпиялық туралы мәлімдеме</h2>
-      <ul class="privacy-list">
-        <li data-i18n="privacy.p1">Бұл сайт — академиялық және шығармашылық портфолио.</li>
-        <li data-i18n="privacy.p2">Сайт жарнамалық трекерлерді әдейі қолданбайды.</li>
-        <li data-i18n="privacy.p3">Сайтта байланыс пішіні жоқ, сондықтан келушілердің хабарламалары жиналмайды.</li>
-        <li data-i18n="privacy.p4">Тіл және тема қалаулары тек сіздің құрылғыңызда (жергілікті) сақталуы мүмкін.</li>
-        <li data-i18n="privacy.p5">Сайт жеке байланыс деректерін жарияламайды.</li>
-        <li data-i18n="privacy.p6">Хабарламаға сезімтал жеке ақпаратты қоспаңыз.</li>
-        <li data-i18n="privacy.p7">Хостинг және пошта провайдерлері деректерді өз құпиялық саясаттарына сәйкес өңдеуі мүмкін.</li>
-      </ul>
-      <button type="button" class="btn btn-ghost privacy-close" data-privacy-close data-i18n="projects.detailsClose">Жабу</button>
-    </div>
-  </div>
-
-  <script type="module" src="./app.js"></script>
-</body>
+<a class="skip-link" data-i18n="a11y.skipToContent" href="#main">Негізгі мазмұнға өту</a>
+<header class="site-header" id="siteHeader">
+<div class="header-inner">
+<a class="wordmark" data-i18n="header.wordmark" href="./index.html">Код пен Шығармашылық</a>
+<nav aria-label="Негізгі навигация" class="main-nav" data-i18n-attr="aria-label:a11y.mainNav" id="mainNav">
+<ul class="nav-list">
+<li><a class="nav-link" data-i18n="nav.home" href="./index.html">Басты бет</a></li>
+<li><a class="nav-link" data-i18n="nav.education" href="./education.html">Білім</a></li>
+<li><a class="nav-link" data-i18n="nav.skills" href="./skills.html">Дағдылар</a></li>
+<li><a class="nav-link" data-i18n="nav.projects" href="./projects.html">Жобалар</a></li>
+<li><a class="nav-link" data-i18n="nav.achievements" href="./achievements.html">Жетістіктер</a></li>
+<li><a aria-current="page" class="nav-link" data-i18n="nav.creative" href="./creative.html">Шығармашылық әлем</a></li>
+<li><a class="nav-link" data-i18n="nav.plans" href="./plans.html">Жоспарлар</a></li>
+</ul>
+</nav>
+<div class="header-controls">
+<div aria-label="Тілді таңдау" class="lang-switch" data-i18n-attr="aria-label:a11y.langSwitch" role="group">
+<button aria-pressed="true" class="lang-btn" data-lang="kk" type="button">ҚАЗ</button>
+<span aria-hidden="true" class="lang-sep">|</span>
+<button aria-pressed="false" class="lang-btn" data-lang="ru" type="button">РУС</button>
+<span aria-hidden="true" class="lang-sep">|</span>
+<button aria-pressed="false" class="lang-btn" data-lang="en" type="button">ENG</button>
+</div>
+<button aria-label="Теманы ауыстыру" aria-pressed="false" class="icon-btn theme-toggle" data-i18n-attr="aria-label:a11y.themeToggle" id="themeToggle" type="button">
+<svg aria-hidden="true" class="icon icon-sun" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" viewbox="0 0 24 24" width="18">
+<circle cx="12" cy="12" r="4.2"></circle>
+<path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4 19 19M19 5l-1.6 1.6M6.6 17.4 5 19"></path>
+</svg>
+<svg aria-hidden="true" class="icon icon-moon" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="18">
+<path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"></path>
+</svg>
+</button>
+<button aria-controls="mainNav" aria-expanded="false" aria-label="Мәзір" class="icon-btn nav-toggle" data-i18n-attr="aria-label:a11y.menuToggle" id="navToggle" type="button">
+<svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" viewbox="0 0 24 24" width="20">
+<path d="M4 7h16M4 12h16M4 17h16"></path>
+</svg>
+</button>
+</div>
+</div>
+</header><main class="creative-editorial" id="main"><section class="ce-intro"><p class="ce-kicker">05 / CREATIVE WORLD</p><h1 data-i18n="creative.editorial.title">Шығармашылық әлем</h1><p data-i18n="creative.editorial.lead">Өнер, әдебиет және технология арқылы қиялымды дамытып, өз әлемдерімді жасаймын.</p></section><section><h2 data-i18n="creative.editorial.gallery">Авторлық жұмыстар</h2><p class="ce-gallery-intro" data-i18n="creative.editorial.galleryIntro">Мұнда шығармашылық жазбаларымда жариялаған авторлық цифрлық иллюстрацияларымның таңдаулы үлгілері жинақталған.</p><div class="ce-gallery"><button class="ce-art" data-art="1" disabled type="button"><span class="ce-art-slot" aria-hidden="true">01</span><img alt="Авторлық жұмыс 1" data-creative-image="" data-i18n-attr="alt:creative.editorial.art1" data-src="./assets/art/artwork-01.webp" hidden=""/></button><button class="ce-art" data-art="2" disabled type="button"><span class="ce-art-slot" aria-hidden="true">02</span><img alt="Авторлық жұмыс 2" data-creative-image="" data-i18n-attr="alt:creative.editorial.art2" data-src="./assets/art/artwork-02.webp" hidden=""/></button><button class="ce-art" data-art="3" disabled type="button"><span class="ce-art-slot" aria-hidden="true">03</span><img alt="Авторлық жұмыс 3" data-creative-image="" data-i18n-attr="alt:creative.editorial.art3" data-src="./assets/art/artwork-03.webp" hidden=""/></button><button class="ce-art" data-art="4" disabled type="button"><span class="ce-art-slot" aria-hidden="true">04</span><img alt="Авторлық жұмыс 4" data-creative-image="" data-i18n-attr="alt:creative.editorial.art4" data-src="./assets/art/artwork-04.webp" hidden=""/></button><button class="ce-art" data-art="5" disabled type="button"><span class="ce-art-slot" aria-hidden="true">05</span><img alt="Авторлық жұмыс 5" data-creative-image="" data-i18n-attr="alt:creative.editorial.art5" data-src="./assets/art/artwork-05.webp" hidden=""/></button><button class="ce-art" data-art="6" disabled type="button"><span class="ce-art-slot" aria-hidden="true">06</span><img alt="Авторлық жұмыс 6" data-creative-image="" data-i18n-attr="alt:creative.editorial.art6" data-src="./assets/art/artwork-06.webp" hidden=""/></button></div></section><section class="ce-interests"><article><h3 data-i18n="creative.editorial.art">Цифрлық өнер</h3><p data-i18n="creative.editorial.artDesc">Кейіпкерлер, түс және композиция арқылы атмосфера қалыптастырамын.</p></article><article><h3 data-i18n="creative.editorial.story">Визуалды баяндау</h3><p data-i18n="creative.editorial.storyDesc">Образдар мен бөлшектер арқылы оқиғаларды жеткіземін.</p></article><article><h3 data-i18n="creative.editorial.tech">Өнер және технология</h3><p data-i18n="creative.editorial.techDesc">Иллюстрацияны интерактивті медиамен және ойын дизайнымен байланыстырамын.</p></article></section><section><h2 data-i18n="creative.editorial.literature">Жолдар арасында</h2><p data-i18n="creative.editorial.litLead">Мені адам психологиясы, еркіндік және қоғам туралы шығармалар қызықтырады.</p><article class="ce-author"><div class="ce-author-row"><img alt="Франц Кафка" data-creative-image="" data-i18n-attr="alt:creative.editorial.kafka" data-src="./assets/literature/kafka.webp" hidden=""/><div><h3 data-i18n="creative.editorial.kafka">Франц Кафка</h3><p data-i18n="creative.editorial.kafkaTheme">Кафка жатсыну, жалғыздық және түсініксіз қоғамдық жүйелер алдындағы дәрменсіздік туралы жазады.</p></div></div><div class="ce-book"><img alt="Құбылу (1915)" data-creative-image="" data-i18n-attr="alt:creative.editorial.metamorphosis" data-src="./assets/literature/metamorphosis.webp" hidden=""/><div><h4 data-i18n="creative.editorial.metamorphosis">Құбылу (1915)</h4><p data-i18n="creative.editorial.metamorphosisDesc">Грегор Замзаның таңғажайып өзгерісі арқылы шығарма отбасы, тұлғалық болмыс және адам қадір-қасиетін зерттейді.</p><a class="footer-link ce-book-link" href="https://www.gutenberg.org/ebooks/5200" rel="noopener noreferrer" target="_blank"><span data-i18n="creative.editorial.read">Кітап туралы</span></a></div></div></article><article class="ce-author"><div class="ce-author-row"><img alt="Фёдор Достоевский" data-creative-image="" data-i18n-attr="alt:creative.editorial.dostoevsky" data-src="./assets/literature/dostoevsky.webp" hidden=""/><div><h3 data-i18n="creative.editorial.dostoevsky">Фёдор Достоевский</h3><p data-i18n="creative.editorial.dostoevskyTheme">Достоевский адам санасын, моральдық қайшылықтарды, таңдау еркіндігі мен жауапкершілікті зерттейді.</p></div></div><div class="ce-book"><img alt="Қылмыс пен жаза (1866)" data-creative-image="" data-i18n-attr="alt:creative.editorial.crime" data-src="./assets/literature/crime-and-punishment.webp" hidden=""/><div><h4 data-i18n="creative.editorial.crime">Қылмыс пен жаза (1866)</h4><p data-i18n="creative.editorial.crimeDesc">Родион Раскольниковтың таңдауы мен оның салдары ар-ождан, кінә және рухани өзгеріс мәселелерін ашады.</p><a class="footer-link ce-book-link" href="https://www.gutenberg.org/ebooks/2554" rel="noopener noreferrer" target="_blank"><span data-i18n="creative.editorial.read">Кітап туралы</span></a></div></div></article><article class="ce-author"><div class="ce-author-row"><img alt="Джордж Оруэлл" data-creative-image="" data-i18n-attr="alt:creative.editorial.orwell" data-src="./assets/literature/orwell.webp" hidden=""/><div><h3 data-i18n="creative.editorial.orwell">Джордж Оруэлл</h3><p data-i18n="creative.editorial.orwellTheme">Оруэлл билік, насихат, теңсіздік және ой еркіндігі мәселелерін көтереді.</p></div></div><div class="ce-book"><img alt="1984 (1949)" data-creative-image="" data-i18n-attr="alt:creative.editorial.book1984" data-src="./assets/literature/1984.webp" hidden=""/><div><h4 data-i18n="creative.editorial.book1984">1984 (1949)</h4><p data-i18n="creative.editorial.book1984Desc">Антиутопияда билік адамның ойы мен жадына бақылау орнатуға тырысады, ал кейіпкер тәуелсіз ойлау құқығын іздейді.</p><a class="footer-link ce-book-link" href="https://www.penguin.co.uk/books/441676/1984-by-orwell-george/9781784876555" rel="noopener noreferrer" target="_blank"><span data-i18n="creative.editorial.read">Кітап туралы</span></a></div></div></article></section><dialog aria-labelledby="ce-caption" id="ce-dialog"><div class="ce-controls"><button data-ce="close" type="button"><span data-i18n="creative.editorial.close">Жабу</span></button></div><img alt="" id="ce-full"/><p aria-live="polite" id="ce-caption"></p><div class="ce-controls"><button data-ce="prev" type="button"><span data-i18n="creative.editorial.prev">Алдыңғы</span></button><button data-ce="next" type="button"><span data-i18n="creative.editorial.next">Келесі</span></button></div></dialog></main>
+<footer class="site-footer">
+<div class="footer-inner">
+<div class="footer-col">
+<span class="wordmark-sm" data-i18n="header.wordmark">Код пен Шығармашылық</span>
+<p class="footer-copy" data-i18n="footer.copy">© 2026 · Академиялық жоба ретінде жасалған портфолио.</p>
+</div>
+<div class="footer-col footer-contact">
+<span class="footer-title" data-i18n="footer.contactTitle">Байланыс</span>
+<a class="footer-link footer-contact-link" data-i18n="footer.contactLink" hidden="" href="mailto:" id="contactEmailLink">Пошта арқылы жазу</a>
+<p class="footer-contact-notice" data-i18n="footer.contactNotice" id="contactNotice">Жеке байланыс деректері ашық жарияланбайды. Академиялық байланыс университеттің ресми арналары арқылы жүргізіледі.</p>
+</div>
+<div class="footer-col footer-actions">
+<a class="footer-link" data-i18n="footer.privacyLink" href="./index.html#privacy">Құпиялық мәлімдемесі</a>
+<a class="footer-link back-to-top" data-i18n="footer.backToTop" href="#main">Жоғары</a>
+</div>
+</div>
+</footer>
+<div class="privacy-modal" hidden="" id="privacy">
+<div class="privacy-backdrop" data-privacy-close=""></div>
+<div aria-labelledby="privacyTitle" aria-modal="true" class="privacy-panel" role="dialog">
+<h2 class="section-title-sm" data-i18n="privacy.title" id="privacyTitle">Құпиялық туралы мәлімдеме</h2>
+<ul class="privacy-list">
+<li data-i18n="privacy.p1">Бұл сайт — академиялық және шығармашылық портфолио.</li>
+<li data-i18n="privacy.p2">Сайт жарнамалық трекерлерді әдейі қолданбайды.</li>
+<li data-i18n="privacy.p3">Сайтта байланыс пішіні жоқ, сондықтан келушілердің хабарламалары жиналмайды.</li>
+<li data-i18n="privacy.p4">Тіл және тема қалаулары тек сіздің құрылғыңызда (жергілікті) сақталуы мүмкін.</li>
+<li data-i18n="privacy.p5">Сайт жеке байланыс деректерін жарияламайды.</li>
+<li data-i18n="privacy.p6">Хабарламаға сезімтал жеке ақпаратты қоспаңыз.</li>
+<li data-i18n="privacy.p7">Хостинг және пошта провайдерлері деректерді өз құпиялық саясаттарына сәйкес өңдеуі мүмкін.</li>
+</ul>
+<button class="btn btn-ghost privacy-close" data-i18n="projects.detailsClose" data-privacy-close="" type="button">Жабу</button>
+</div>
+</div>
+<script src="./app.js" type="module"></script>
+<script src="./creative-gallery.js" type="module"></script></body>
 </html>

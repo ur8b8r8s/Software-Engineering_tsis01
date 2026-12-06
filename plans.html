@@ -1,142 +1,76 @@
 <!DOCTYPE html>
+
 <html lang="kk">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" data-i18n-attr="content:meta.plans.description" content="Болашақ академиялық, кәсіби және шығармашылық мақсаттар." />
-  <title data-i18n="meta.plans.title">Жоспарлар — Код пен шығармашылық арасында</title>
-  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="./styles.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Кәсіби мақсаттар мен жеке ұстанымдар." data-i18n-attr="content:meta.creative.description" name="description"/>
+<title data-i18n="meta.plans.title">Келесі тарау — портфолио</title>
+<link href="./assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="./styles.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&amp;family=Inter:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="./plans.css" rel="stylesheet"/></head>
+<body class="plans-page">
+<a class="skip-link" data-i18n="a11y.skipToContent" href="#main">Негізгі мазмұнға өту</a>
+<header class="site-header" id="siteHeader">
+<div class="header-inner">
+<a class="wordmark" data-i18n="header.wordmark" href="./index.html">Код пен Шығармашылық</a>
+<nav aria-label="Негізгі навигация" class="main-nav" data-i18n-attr="aria-label:a11y.mainNav" id="mainNav">
+<ul class="nav-list">
+<li><a class="nav-link" data-i18n="nav.home" href="./index.html">Басты бет</a></li>
+<li><a class="nav-link" data-i18n="nav.education" href="./education.html">Білім</a></li>
+<li><a class="nav-link" data-i18n="nav.skills" href="./skills.html">Дағдылар</a></li>
+<li><a class="nav-link" data-i18n="nav.projects" href="./projects.html">Жобалар</a></li>
+<li><a class="nav-link" data-i18n="nav.achievements" href="./achievements.html">Жетістіктер</a></li>
+<li><a class="nav-link" data-i18n="nav.creative" href="./creative.html">Шығармашылық әлем</a></li>
+<li><a aria-current="page" class="nav-link" data-i18n="nav.plans" href="./plans.html">Жоспарлар</a></li>
+</ul>
+</nav>
+<div class="header-controls">
+<div aria-label="Тілді таңдау" class="lang-switch" data-i18n-attr="aria-label:a11y.langSwitch" role="group">
+<button aria-pressed="true" class="lang-btn" data-lang="kk" type="button">ҚАЗ</button>
+<span aria-hidden="true" class="lang-sep">|</span>
+<button aria-pressed="false" class="lang-btn" data-lang="ru" type="button">РУС</button>
+<span aria-hidden="true" class="lang-sep">|</span>
+<button aria-pressed="false" class="lang-btn" data-lang="en" type="button">ENG</button>
+</div>
+<button aria-label="Теманы ауыстыру" aria-pressed="false" class="icon-btn theme-toggle" data-i18n-attr="aria-label:a11y.themeToggle" id="themeToggle" type="button">
+<svg aria-hidden="true" class="icon icon-sun" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" viewbox="0 0 24 24" width="18">
+<circle cx="12" cy="12" r="4.2"></circle>
+<path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4 19 19M19 5l-1.6 1.6M6.6 17.4 5 19"></path>
+</svg>
+<svg aria-hidden="true" class="icon icon-moon" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="18">
+<path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"></path>
+</svg>
+</button>
+<button aria-controls="mainNav" aria-expanded="false" aria-label="Мәзір" class="icon-btn nav-toggle" data-i18n-attr="aria-label:a11y.menuToggle" id="navToggle" type="button">
+<svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" viewbox="0 0 24 24" width="20">
+<path d="M4 7h16M4 12h16M4 17h16"></path>
+</svg>
+</button>
+</div>
+</div>
+</header><main class="next-chapter" id="main"><section class="nc-hero"><p class="nc-kicker">06 / <span data-i18n="plans.next.title">Келесі тарау</span></p><h1><span data-i18n="plans.next.identity">МЕН</span></h1><div aria-live="off" class="nc-words"><span data-i18n="plans.next.word0" data-nc-word="0">әзірлеушімін.</span><span data-i18n="plans.next.word1" data-nc-word="1" hidden="">жасаушымын.</span><span data-i18n="plans.next.word2" data-nc-word="2" hidden="">үйренушімін.</span><span data-i18n="plans.next.word3" data-nc-word="3" hidden="">арманшылмын.</span><span data-i18n="plans.next.word4" data-nc-word="4" hidden="">дамып келемін.</span></div><blockquote><span data-i18n="plans.next.quote">Бәрі ойдан басталады. Сенім әрекетке жол ашады.</span></blockquote><div class="nc-controls"><button data-i18n="plans.next.prev" data-nc="prev" type="button">Алдыңғы</button><button data-i18n="plans.next.next" data-nc="next" type="button">Келесі</button><button data-i18n="plans.next.pause" data-nc="pause" type="button">Тоқтату</button><button data-i18n="plans.next.resume" data-nc="resume" hidden="" type="button">Жалғастыру</button></div></section><section class="nc-text"><h2 data-i18n="plans.next.philosophy">Менің ұстанымым</h2><p data-i18n="plans.next.philosophyText">Көп нәрсе ойдан басталады. Өз мүмкіндігіме сену маған әрекет етуге, қателіктерден үйренуге және саналы таңдау жасауға көмектеседі. Болашақ — бір ғана ойдың емес, тұрақты еңбектің де нәтижесі.</p></section><section class="nc-text"><h2 data-i18n="plans.next.vision">Адамдарға пайдалы технология</h2><p data-i18n="plans.next.visionText">Күнделікті мәселелерді шешетін, қолжетімді әрі ыңғайлы қосымшалар жасағым келеді. Сапалы бағдарламалық жасақтама, қауіпсіздік және пайдаланушы тәжірибесі — кәсіби дамуымның негізгі бағыттары.</p></section><section class="nc-roadmap"><h2 data-i18n="plans.next.roadmap">Даму жол картасы</h2><details class="nc-step"><summary><span class="nc-number">01</span><svg aria-hidden="true" fill="none" height="28" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" width="28"><path d="M8 6 2 12l6 6m8-12 6 6-6 6"></path></svg><span data-i18n="plans.next.g0">Қосымша әзірлеу</span><span aria-hidden="true" class="nc-plus">+</span></summary><div class="nc-detail"><p data-i18n="plans.next.b0">Frontend, backend және қосымша архитектурасы бойынша білімімді тереңдету.</p><p class="nc-tags">Full-Stack · REST API · Architecture</p></div></details><details class="nc-step"><summary><span class="nc-number">02</span><svg aria-hidden="true" fill="none" height="28" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" width="28"><path d="M3 7l9-4 9 4-9 4zM3 12l9 4 9-4M3 17l9 4 9-4"></path></svg><span data-i18n="plans.next.g1">Инженерлік шеберлік</span><span aria-hidden="true" class="nc-plus">+</span></summary><div class="nc-detail"><p data-i18n="plans.next.b1">Тестілеу, қолдау және қауіпсіздік арқылы сенімді бағдарламалар жасау.</p><p class="nc-tags">Clean Code · Testing · Security</p></div></details><details class="nc-step"><summary><span class="nc-number">03</span><svg aria-hidden="true" fill="none" height="28" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" width="28"><path d="M12 21S3 15 3 8a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 7-9 13-9 13"></path></svg><span data-i18n="plans.next.g2">Адамдарға арналған технология</span><span aria-hidden="true" class="nc-plus">+</span></summary><div class="nc-detail"><p data-i18n="plans.next.b2">Пайдаланушылардың нақты қажеттіліктеріне сай қолжетімді қосымшалар жобалау.</p><p class="nc-tags">Accessibility · UX · Problem Solving</p></div></details><details class="nc-step"><summary><span class="nc-number">04</span><svg aria-hidden="true" fill="none" height="28" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" width="28"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"></path></svg><span data-i18n="plans.next.g3">Шығармашылық инновация</span><span aria-hidden="true" class="nc-plus">+</span></summary><div class="nc-detail"><p data-i18n="plans.next.b3">Бағдарламалау, цифрлық өнер және интерактивті баяндауды біріктіру.</p><p class="nc-tags">Digital Art · Game Development · UI/UX</p></div></details><details class="nc-step"><summary><span class="nc-number">05</span><svg aria-hidden="true" fill="none" height="28" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" width="28"><path d="M3 12a9 9 0 1 0 3-7M3 3v6h6"></path></svg><span data-i18n="plans.next.g4">Үздіксіз даму</span><span aria-hidden="true" class="nc-plus">+</span></summary><div class="nc-detail"><p data-i18n="plans.next.b4">Оқуды, топтық жұмысты және шығармашылық блогымды дамытуды жалғастыру.</p><p class="nc-tags">Learning · Collaboration · Creativity</p></div></details></section><section class="nc-ending"><h2 data-i18n="plans.next.ending1">Мен әлі қалыптасу үстіндемін.</h2><h2 data-i18n="plans.next.ending2">Мен дамып келемін.</h2><p data-i18n="plans.next.endingText">Үйренуді, жасауды және жаңа мүмкіндіктерді ашуды жалғастырамын.</p></section></main>
+<footer class="site-footer">
+<div class="footer-inner">
+<div class="footer-col">
+<span class="wordmark-sm" data-i18n="header.wordmark">Код пен Шығармашылық</span>
+<p class="footer-copy" data-i18n="footer.copy">© 2026 · Академиялық жоба ретінде жасалған портфолио.</p>
+</div>
+<div class="footer-col footer-contact">
+<span class="footer-title" data-i18n="footer.contactTitle">Байланыс</span>
 
-<body>
-  <a class="skip-link" href="#main" data-i18n="a11y.skipToContent">Негізгі мазмұнға өту</a>
 
-  <header class="site-header" id="siteHeader">
-    <div class="header-inner">
-      <a href="./index.html" class="wordmark" data-i18n="header.wordmark">Код пен Шығармашылық</a>
+<a class="footer-link footer-contact-link" data-i18n="plans.next.contact" href="./index.html#contact">Outlook</a></div>
+<div class="footer-col footer-actions">
 
-      <nav class="main-nav" id="mainNav" aria-label="Негізгі навигация" data-i18n-attr="aria-label:a11y.mainNav">
-        <ul class="nav-list">
-          <li><a href="./index.html" class="nav-link" data-i18n="nav.home">Басты бет</a></li>
-          <li><a href="./education.html" class="nav-link" data-i18n="nav.education">Білім</a></li>
-          <li><a href="./skills.html" class="nav-link" data-i18n="nav.skills">Дағдылар</a></li>
-          <li><a href="./projects.html" class="nav-link" data-i18n="nav.projects">Жобалар</a></li>
-          <li><a href="./achievements.html" class="nav-link" data-i18n="nav.achievements">Жетістіктер</a></li>
-          <li><a href="./creative.html" class="nav-link" data-i18n="nav.creative">Шығармашылық әлем</a></li>
-          <li><a href="./plans.html" class="nav-link" data-i18n="nav.plans" aria-current="page">Жоспарлар</a></li>
-        </ul>
-      </nav>
+<a class="footer-link back-to-top" data-i18n="footer.backToTop" href="#main">Жоғары</a>
+</div>
+</div>
+</footer>
 
-      <div class="header-controls">
-        <div class="lang-switch" role="group" aria-label="Тілді таңдау" data-i18n-attr="aria-label:a11y.langSwitch">
-          <button type="button" class="lang-btn" data-lang="kk" aria-pressed="true">ҚАЗ</button>
-          <span class="lang-sep" aria-hidden="true">|</span>
-          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">РУС</button>
-          <span class="lang-sep" aria-hidden="true">|</span>
-          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">ENG</button>
-        </div>
-
-        <button type="button" class="icon-btn theme-toggle" id="themeToggle"
-          aria-pressed="false" data-i18n-attr="aria-label:a11y.themeToggle" aria-label="Теманы ауыстыру">
-          <svg class="icon icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-            stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4.2" />
-            <path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4 19 19M19 5l-1.6 1.6M6.6 17.4 5 19" />
-          </svg>
-          <svg class="icon icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-            stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" />
-          </svg>
-        </button>
-
-        <button type="button" class="icon-btn nav-toggle" id="navToggle" aria-expanded="false"
-          aria-controls="mainNav" data-i18n-attr="aria-label:a11y.menuToggle" aria-label="Мәзір">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
-            stroke-linecap="round" aria-hidden="true">
-            <path d="M4 7h16M4 12h16M4 17h16" />
-          </svg>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="section" aria-labelledby="plansTitle">
-      <div class="section-inner">
-        <p class="kicker"><span class="sec-num" aria-hidden="true">06</span><span data-i18n="plans.kicker">Бөлім 06</span></p>
-        <h1 id="plansTitle" class="section-title" data-i18n="plans.title">Алдағы уақыт</h1>
-        <p class="section-lead" data-i18n="plans.lead">Жалпы бағыттар мен мақсаттар — нақты мерзімдер көрсетілмейді.</p>
-
-        <blockquote class="plans-quote reveal">
-          <p data-i18n="plans.quote">Қолданушыларға пайдалы қосымшалар әзірлеп, бағдарламалық инженерия мен дизайн дағдыларымды дамытқым келеді. Сонымен қатар шығармашылық блогымды жүргізіп, цифрлық өнермен айналысуды жалғастырамын.</p>
-        </blockquote>
-
-        <h2 class="section-title-sm" data-i18n="plans.roadmapTitle">Жол картасы</h2>
-        <ol class="roadmap">
-          <li class="roadmap-item reveal">
-            <span class="roadmap-marker" aria-hidden="true"></span>
-            <h3 data-i18n="plans.goal1">Бағдарламалық инженерия дағдыларын дамыта түсу</h3>
-            <p data-i18n="plans.goal1Body">Тереңірек техникалық білім мен тәжірибе жинақтау.</p>
-          </li>
-          <li class="roadmap-item reveal">
-            <span class="roadmap-marker" aria-hidden="true"></span>
-            <h3 data-i18n="plans.goal2">Веб-әзірлеу мен интерактивті қосымшаларды жақсарту</h3>
-            <p data-i18n="plans.goal2Body">Заманауи веб-технологиялармен және интерактивті форматтармен жұмысты жалғастыру.</p>
-          </li>
-          <li class="roadmap-item reveal">
-            <span class="roadmap-marker" aria-hidden="true"></span>
-            <h3 data-i18n="plans.goal3">Бағдарламалау мен шығармашылық дизайнды біріктіру</h3>
-            <p data-i18n="plans.goal3Body">Техникалық және көркем шешімдерді қатар ұштастыру.</p>
-          </li>
-          <li class="roadmap-item reveal">
-            <span class="roadmap-marker" aria-hidden="true"></span>
-            <h3 data-i18n="plans.goal4">Шығармашылық блогымды дамыту</h3>
-            <p data-i18n="plans.goal4Body">Цифрлық иллюстрация мен визуалды әңгімелеуді кәсіби дамумен қатар жалғастыру.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-  </main>
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <div class="footer-col">
-        <span class="wordmark-sm" data-i18n="header.wordmark">Код пен Шығармашылық</span>
-        <p class="footer-copy" data-i18n="footer.copy">© 2026 · Академиялық жоба ретінде жасалған портфолио.</p>
-      </div>
-      <div class="footer-col footer-contact">
-        <span class="footer-title" data-i18n="footer.contactTitle">Байланыс</span>
-        <a class="footer-link footer-contact-link" id="contactEmailLink" href="mailto:" hidden
-          data-i18n="footer.contactLink">Пошта арқылы жазу</a>
-        <p class="footer-contact-notice" id="contactNotice" data-i18n="footer.contactNotice">Жеке байланыс деректері ашық жарияланбайды. Академиялық байланыс университеттің ресми арналары арқылы жүргізіледі.</p>
-      </div>
-      <div class="footer-col footer-actions">
-        <a href="./index.html#privacy" class="footer-link" data-i18n="footer.privacyLink">Құпиялық мәлімдемесі</a>
-        <a href="#main" class="footer-link back-to-top" data-i18n="footer.backToTop">Жоғары</a>
-      </div>
-    </div>
-  </footer>
-
-  <div id="privacy" class="privacy-modal" hidden>
-    <div class="privacy-backdrop" data-privacy-close></div>
-    <div class="privacy-panel" role="dialog" aria-modal="true" aria-labelledby="privacyTitle">
-      <h2 id="privacyTitle" class="section-title-sm" data-i18n="privacy.title">Құпиялық туралы мәлімдеме</h2>
-      <ul class="privacy-list">
-        <li data-i18n="privacy.p1">Бұл сайт — академиялық және шығармашылық портфолио.</li>
-        <li data-i18n="privacy.p2">Сайт жарнамалық трекерлерді әдейі қолданбайды.</li>
-        <li data-i18n="privacy.p3">Сайтта байланыс пішіні жоқ, сондықтан келушілердің хабарламалары жиналмайды.</li>
-        <li data-i18n="privacy.p4">Тіл және тема қалаулары тек сіздің құрылғыңызда (жергілікті) сақталуы мүмкін.</li>
-        <li data-i18n="privacy.p5">Сайт жеке байланыс деректерін жарияламайды.</li>
-        <li data-i18n="privacy.p6">Хабарламаға сезімтал жеке ақпаратты қоспаңыз.</li>
-        <li data-i18n="privacy.p7">Хостинг және пошта провайдерлері деректерді өз құпиялық саясаттарына сәйкес өңдеуі мүмкін.</li>
-      </ul>
-      <button type="button" class="btn btn-ghost privacy-close" data-privacy-close data-i18n="projects.detailsClose">Жабу</button>
-    </div>
-  </div>
-
-  <script type="module" src="./app.js"></script>
-</body>
+<script src="./app.js" type="module"></script>
+<script src="./plans.js" type="module"></script></body>
 </html>

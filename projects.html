@@ -1,283 +1,293 @@
 <!DOCTYPE html>
+
 <html lang="kk">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" data-i18n-attr="content:meta.projects.description" content="Академиялық және шығармашылық жобалар: ойын әзірлеу, веб-қосымшалар, машиналық оқыту және цифрлық иллюстрация." />
-  <title data-i18n="meta.projects.title">Жобалар — Код пен шығармашылық арасында</title>
-  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="./styles.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Академиялық және шығармашылық жобалар: ойын әзірлеу, веб-қосымшалар, машиналық оқыту және цифрлық иллюстрация." data-i18n-attr="content:meta.projects.description" name="description"/>
+<title data-i18n="meta.projects.title">Жобалар — Код пен шығармашылық арасында</title>
+<link href="./assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="./styles.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&amp;family=Inter:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
 </head>
-
 <body>
-  <a class="skip-link" href="#main" data-i18n="a11y.skipToContent">Негізгі мазмұнға өту</a>
-
-  <header class="site-header" id="siteHeader">
-    <div class="header-inner">
-      <a href="./index.html" class="wordmark" data-i18n="header.wordmark">Код пен Шығармашылық</a>
-
-      <nav class="main-nav" id="mainNav" aria-label="Негізгі навигация" data-i18n-attr="aria-label:a11y.mainNav">
-        <ul class="nav-list">
-          <li><a href="./index.html" class="nav-link" data-i18n="nav.home">Басты бет</a></li>
-          <li><a href="./education.html" class="nav-link" data-i18n="nav.education">Білім</a></li>
-          <li><a href="./skills.html" class="nav-link" data-i18n="nav.skills">Дағдылар</a></li>
-          <li><a href="./projects.html" class="nav-link" data-i18n="nav.projects" aria-current="page">Жобалар</a></li>
-          <li><a href="./achievements.html" class="nav-link" data-i18n="nav.achievements">Жетістіктер</a></li>
-          <li><a href="./creative.html" class="nav-link" data-i18n="nav.creative">Шығармашылық әлем</a></li>
-          <li><a href="./plans.html" class="nav-link" data-i18n="nav.plans">Жоспарлар</a></li>
-        </ul>
-      </nav>
-
-      <div class="header-controls">
-        <div class="lang-switch" role="group" aria-label="Тілді таңдау" data-i18n-attr="aria-label:a11y.langSwitch">
-          <button type="button" class="lang-btn" data-lang="kk" aria-pressed="true">ҚАЗ</button>
-          <span class="lang-sep" aria-hidden="true">|</span>
-          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">РУС</button>
-          <span class="lang-sep" aria-hidden="true">|</span>
-          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">ENG</button>
-        </div>
-
-        <button type="button" class="icon-btn theme-toggle" id="themeToggle"
-          aria-pressed="false" data-i18n-attr="aria-label:a11y.themeToggle" aria-label="Теманы ауыстыру">
-          <svg class="icon icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-            stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4.2" />
-            <path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4 19 19M19 5l-1.6 1.6M6.6 17.4 5 19" />
-          </svg>
-          <svg class="icon icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-            stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" />
-          </svg>
-        </button>
-
-        <button type="button" class="icon-btn nav-toggle" id="navToggle" aria-expanded="false"
-          aria-controls="mainNav" data-i18n-attr="aria-label:a11y.menuToggle" aria-label="Мәзір">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
-            stroke-linecap="round" aria-hidden="true">
-            <path d="M4 7h16M4 12h16M4 17h16" />
-          </svg>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="section" aria-labelledby="projectsTitle">
-      <div class="section-inner">
-        <p class="kicker"><span class="sec-num" aria-hidden="true">03</span><span data-i18n="projects.kicker">Бөлім 03</span></p>
-        <h1 id="projectsTitle" class="section-title" data-i18n="projects.title">Таңдалған жобалар</h1>
-        <p class="section-lead" data-i18n="projects.lead">Академиялық және шығармашылық жобалар. Детальдарды ашу үшін «Толығырақ» батырмасын басыңыз.</p>
-
-        <div class="project-grid" id="projectGrid">
-          <article class="project-card reveal" id="project-ward">
-            <div class="project-visual visual-ward" aria-hidden="true">
-              <div class="pv pv-ward"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-            </div>
-            <div class="project-body">
-              <div class="project-topline">
-                <h2>WARD 0</h2>
-                <span class="status-badge" data-i18n="projects.ward.status">Әзірленуде</span>
-              </div>
-              <p data-i18n="projects.ward.desc">Unity 6 және C# негізінде жасалған пиксель-арт жанрындағы психологиялық құпия және тіршілік ойыны.</p>
-              <p class="tech-line"><span class="tech-label" data-i18n="projects.techLabel">Технологиялар:</span> Unity 6 · C#</p>
-              <button type="button" class="btn btn-ghost details-btn" aria-expanded="false" aria-controls="details-ward" data-i18n="projects.detailsBtn">Толығырақ</button>
-              <div class="expander-panel details-panel" id="details-ward" hidden>
-                <h3 data-i18n="projects.ward.overviewTitle">Жоба шолуы</h3>
-                <p data-i18n="projects.ward.overview">WARD 0 — пиксель-арт стилінде жасалған психологиялық құпия және тіршілік ойыны. Жоба Unity 6 ойын движогы мен C# тілінде әзірленуде және аяқталмаған күйінде қалады.</p>
-                <h3 data-i18n="projects.ward.featuresTitle">Функциялары</h3>
-                <ul class="detail-list">
-                  <li data-i18n="projects.ward.feature1">Кейіпкер қозғалысы</li>
-                  <li data-i18n="projects.ward.feature2">Бағыттық кейіпкер анимациялары</li>
-                  <li data-i18n="projects.ward.feature3">Интерактивтік диалог</li>
-                  <li data-i18n="projects.ward.feature4">Атмосфералық орта</li>
-                </ul>
-                <p class="draft-tag" data-i18n="projects.ward.contextLabel">Жеке жоба</p>
-                <p class="draft-tag" data-i18n="projects.ward.statusLabel">Қазіргі күйі: әзірленуде. Толық ойын аяқталды деп есептелмейді.</p>
-                <p class="draft-tag" data-i18n="projects.noSource">Бұл жобаның ашық бастапқы коды қолжетімсіз.</p>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card reveal" id="project-dada">
-            <div class="project-visual visual-dada" aria-hidden="true">
-              <div class="pv pv-dada">
-                <svg viewBox="0 0 200 120" role="img">
-                  <path d="M60 100 A45 45 0 0 1 140 100 Z" class="dada-crust" />
-                  <circle cx="85" cy="85" r="7" class="dada-top" />
-                  <circle cx="112" cy="78" r="6" class="dada-top" />
-                  <circle cx="100" cy="92" r="5" class="dada-top2" />
-                </svg>
-              </div>
-            </div>
-            <div class="project-body">
-              <div class="project-topline">
-                <h2 data-i18n="projects.dada.title">DaDa Pizza</h2>
-                <span class="team-badge" data-i18n="projects.teamBadge">Топтық жоба</span>
-              </div>
-              <p data-i18n="projects.dada.desc">Пиццаға онлайн тапсырыс беру мен тағам жеткізуге бағытталған академиялық топтық full-stack веб-қосымша.</p>
-              <p class="tech-line"><span class="tech-label" data-i18n="projects.techLabel">Технологиялар:</span> Angular · TypeScript · Django</p>
-              <button type="button" class="btn btn-ghost details-btn" aria-expanded="false" aria-controls="details-dada" data-i18n="projects.detailsBtn">Толығырақ</button>
-              <div class="expander-panel details-panel" id="details-dada" hidden>
-                <h3 data-i18n="projects.dada.overviewTitle">Жоба шолуы</h3>
-                <p data-i18n="projects.dada.overview">DaDa Pizza — 2026 жылдың сәуірінде әзірленген академиялық топтық full-stack веб-қосымша. Пиццаға онлайн тапсырыс беру мен тағам жеткізуге бағытталған. Frontend және backend бөліктері командада үйлестіріліп әзірленді.</p>
-                <p class="entry-meta" data-i18n="projects.dada.dateLabel">2026 жылғы сәуір</p>
-                <h3 data-i18n="projects.dada.featuresTitle">Функциялары</h3>
-                <ul class="detail-list">
-                  <li data-i18n="projects.dada.feature1">Өнім каталогы мен мәзір</li>
-                  <li data-i18n="projects.dada.feature2">Өнім карточкалары</li>
-                  <li data-i18n="projects.dada.feature3">Себет</li>
-                  <li data-i18n="projects.dada.feature4">Тапсырыс беру</li>
-                  <li data-i18n="projects.dada.feature5">Пайдаланушы аутентификациясы</li>
-                </ul>
-                <h3 data-i18n="projects.dada.archTitle">Архитектурасы</h3>
-                <ul class="detail-list">
-                  <li data-i18n="projects.dada.archFrontend">Frontend: Angular, TypeScript</li>
-                  <li data-i18n="projects.dada.archBackend">Backend: Python, Django, Django REST Framework</li>
-                  <li data-i18n="projects.dada.archApi">Байланыс: REST API</li>
-                  <li data-i18n="projects.dada.archAuth">Аутентификация: JWT токендер</li>
-                </ul>
-                <p class="draft-tag" data-i18n="projects.dada.contextLabel">Топтық оқу жобасы.</p>
-                <h3 data-i18n="projects.dada.contributionTitle">Менің үлесім</h3>
+<a class="skip-link" data-i18n="a11y.skipToContent" href="#main">Негізгі мазмұнға өту</a>
+<header class="site-header" id="siteHeader">
+<div class="header-inner">
+<a class="wordmark" data-i18n="header.wordmark" href="./index.html">Код пен Шығармашылық</a>
+<nav aria-label="Негізгі навигация" class="main-nav" data-i18n-attr="aria-label:a11y.mainNav" id="mainNav">
+<ul class="nav-list">
+<li><a class="nav-link" data-i18n="nav.home" href="./index.html">Басты бет</a></li>
+<li><a class="nav-link" data-i18n="nav.education" href="./education.html">Білім</a></li>
+<li><a class="nav-link" data-i18n="nav.skills" href="./skills.html">Дағдылар</a></li>
+<li><a aria-current="page" class="nav-link" data-i18n="nav.projects" href="./projects.html">Жобалар</a></li>
+<li><a class="nav-link" data-i18n="nav.achievements" href="./achievements.html">Жетістіктер</a></li>
+<li><a class="nav-link" data-i18n="nav.creative" href="./creative.html">Шығармашылық әлем</a></li>
+<li><a class="nav-link" data-i18n="nav.plans" href="./plans.html">Жоспарлар</a></li>
+</ul>
+</nav>
+<div class="header-controls">
+<div aria-label="Тілді таңдау" class="lang-switch" data-i18n-attr="aria-label:a11y.langSwitch" role="group">
+<button aria-pressed="true" class="lang-btn" data-lang="kk" type="button">ҚАЗ</button>
+<span aria-hidden="true" class="lang-sep">|</span>
+<button aria-pressed="false" class="lang-btn" data-lang="ru" type="button">РУС</button>
+<span aria-hidden="true" class="lang-sep">|</span>
+<button aria-pressed="false" class="lang-btn" data-lang="en" type="button">ENG</button>
+</div>
+<button aria-label="Теманы ауыстыру" aria-pressed="false" class="icon-btn theme-toggle" data-i18n-attr="aria-label:a11y.themeToggle" id="themeToggle" type="button">
+<svg aria-hidden="true" class="icon icon-sun" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" viewbox="0 0 24 24" width="18">
+<circle cx="12" cy="12" r="4.2"></circle>
+<path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5 5l1.6 1.6M17.4 17.4 19 19M19 5l-1.6 1.6M6.6 17.4 5 19"></path>
+</svg>
+<svg aria-hidden="true" class="icon icon-moon" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="18">
+<path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"></path>
+</svg>
+</button>
+<button aria-controls="mainNav" aria-expanded="false" aria-label="Мәзір" class="icon-btn nav-toggle" data-i18n-attr="aria-label:a11y.menuToggle" id="navToggle" type="button">
+<svg aria-hidden="true" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-width="1.6" viewbox="0 0 24 24" width="20">
+<path d="M4 7h16M4 12h16M4 17h16"></path>
+</svg>
+</button>
+</div>
+</div>
+</header>
+<main class="projects-showcase" id="main">
+<section aria-labelledby="projectsTitle" class="section">
+<div class="section-inner">
+<p class="kicker"><span aria-hidden="true" class="sec-num">03</span><span data-i18n="projects.kicker">Бөлім 03</span></p>
+<h1 class="section-title" data-i18n="projects.title" id="projectsTitle">Таңдалған жобалар</h1>
+<p class="section-lead" data-i18n="projects.showcase.lead">Идеядан іске асыруға дейін — академиялық, техникалық және шығармашылық жобаларымның жинағы.</p>
+<div aria-label="Жобаларды санат бойынша сүзу" class="project-filters" data-i18n-attr="aria-label:projects.showcase.filterLabel" hidden="" role="group"><button aria-pressed="true" class="project-filter" data-i18n="projects.showcase.all" data-project-filter="all" type="button">Барлығы</button><button aria-pressed="false" class="project-filter" data-i18n="projects.showcase.web" data-project-filter="web" type="button">Веб-әзірлеу</button><button aria-pressed="false" class="project-filter" data-i18n="projects.showcase.game" data-project-filter="game" type="button">Ойын әзірлеу</button><button aria-pressed="false" class="project-filter" data-i18n="projects.showcase.data" data-project-filter="data" type="button">Деректерді талдау</button><button aria-pressed="false" class="project-filter" data-i18n="projects.showcase.art" data-project-filter="art" type="button">Шығармашылық</button></div><div class="project-grid" id="projectGrid">
+<article class="project-card" data-category="game" id="project-ward">
+<div aria-hidden="true" class="project-visual visual-ward project-media" data-screenshot-slot="ward">
+<div class="pv pv-ward"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+</div>
+<div class="project-body"><p class="project-category" data-i18n="projects.showcase.featured">Басты жоба</p>
+<div class="project-topline">
+<h2>WARD 0</h2>
+<span class="status-badge" data-i18n="projects.ward.status">Әзірленуде</span>
+</div>
+<p data-i18n="projects.ward.desc">Unity 6 және C# негізінде жасалған пиксель-арт жанрындағы психологиялық құпия және тіршілік ойыны.</p>
+<p class="tech-line"><span class="tech-label" data-i18n="projects.techLabel">Технологиялар:</span> Unity 6 · C# · Pixel Art</p>
+<button aria-controls="details-ward" aria-expanded="false" class="btn btn-ghost details-btn" data-i18n="projects.detailsBtn" type="button">Толығырақ</button>
+<div class="expander-panel details-panel" hidden="" id="details-ward">
+<h3 data-i18n="projects.ward.overviewTitle">Жоба шолуы</h3>
+<p data-i18n="projects.ward.overview">WARD 0 — пиксель-арт стилінде жасалған психологиялық құпия және тіршілік ойыны. Жоба Unity 6 ойын движогы мен C# тілінде әзірленуде және аяқталмаған күйінде қалады.</p>
+<h3 data-i18n="projects.ward.featuresTitle">Функциялары</h3>
+<ul class="detail-list">
+<li data-i18n="projects.ward.feature1">Кейіпкер қозғалысы</li>
+<li data-i18n="projects.ward.feature2">Бағыттық кейіпкер анимациялары</li>
+<li data-i18n="projects.ward.feature3">Интерактивтік диалог</li>
+<li data-i18n="projects.ward.feature4">Атмосфералық орта</li>
+</ul>
+<p class="draft-tag" data-i18n="projects.ward.contextLabel">Жеке жоба</p>
+<p class="draft-tag" data-i18n="projects.ward.statusLabel">Қазіргі күйі: әзірленуде. Толық ойын аяқталды деп есептелмейді.</p>
+<p class="draft-tag" data-i18n="projects.noSource">Бұл жобаның ашық бастапқы коды қолжетімсіз.</p>
+<h3 class="" data-i18n="projects.showcase.contribution">Менің үлесім</h3><p class="" data-i18n="projects.showcase.wardContribution">Кейіпкер қозғалысын, анимацияларды және диалог жүйесін әзірлеймін.</p></div>
+</div>
+</article>
+<article class="project-card" data-category="web" id="project-dada">
+<div aria-hidden="true" class="project-visual visual-dada project-media" data-screenshot-slot="dada">
+<div class="pv pv-dada">
+<svg role="img" viewbox="0 0 200 120">
+<path class="dada-crust" d="M60 100 A45 45 0 0 1 140 100 Z"></path>
+<circle class="dada-top" cx="85" cy="85" r="7"></circle>
+<circle class="dada-top" cx="112" cy="78" r="6"></circle>
+<circle class="dada-top2" cx="100" cy="92" r="5"></circle>
+</svg>
+</div>
+</div>
+<div class="project-body"><p class="project-category" data-i18n="projects.showcase.web">Веб-әзірлеу</p>
+<div class="project-topline">
+<h2 data-i18n="projects.dada.title">DaDa Pizza</h2>
+<span class="team-badge" data-i18n="projects.teamBadge">Топтық жоба</span>
+</div>
+<p data-i18n="projects.dada.desc">Пиццаға онлайн тапсырыс беру мен тағам жеткізуге бағытталған академиялық топтық full-stack веб-қосымша.</p>
+<p class="tech-line"><span class="tech-label" data-i18n="projects.techLabel">Технологиялар:</span> Angular · TypeScript · Django · REST API · JWT</p>
+<button aria-controls="details-dada" aria-expanded="false" class="btn btn-ghost details-btn" data-i18n="projects.detailsBtn" type="button">Толығырақ</button>
+<div class="expander-panel details-panel" hidden="" id="details-dada">
+<h3 data-i18n="projects.dada.overviewTitle">Жоба шолуы</h3>
+<p data-i18n="projects.dada.overview">DaDa Pizza — 2026 жылдың сәуірінде әзірленген академиялық топтық full-stack веб-қосымша. Пиццаға онлайн тапсырыс беру мен тағам жеткізуге бағытталған. Frontend және backend бөліктері командада үйлестіріліп әзірленді.</p>
+<p class="entry-meta" data-i18n="projects.dada.dateLabel">2026 жылғы сәуір</p>
+<h3 data-i18n="projects.dada.featuresTitle">Функциялары</h3>
+<ul class="detail-list">
+<li data-i18n="projects.dada.feature1">Өнім каталогы мен мәзір</li>
+<li data-i18n="projects.dada.feature2">Өнім карточкалары</li>
+<li data-i18n="projects.dada.feature3">Себет</li>
+<li data-i18n="projects.dada.feature4">Тапсырыс беру</li>
+<li data-i18n="projects.dada.feature5">Пайдаланушы аутентификациясы</li>
+</ul>
+<h3 data-i18n="projects.dada.archTitle">Архитектурасы</h3>
+<ul class="detail-list">
+<li data-i18n="projects.dada.archFrontend">Frontend: Angular, TypeScript</li>
+<li data-i18n="projects.dada.archBackend">Backend: Python, Django, Django REST Framework</li>
+<li data-i18n="projects.dada.archApi">Байланыс: REST API</li>
+<li data-i18n="projects.dada.archAuth">Аутентификация: JWT токендер</li>
+</ul>
+<p class="draft-tag" data-i18n="projects.dada.contextLabel">Топтық оқу жобасы.</p>
+<h3 data-i18n="projects.dada.contributionTitle">Менің үлесім</h3>
 <ul><li data-i18n="projects.dada.contribution1">Angular клиентін Django REST Framework API-мен біріктіріп, деректер алмасу мен JWT аутентификациясын реттедім.</li><li data-i18n="projects.dada.contribution2">API эндпоинттерін, деректерді тексеруді және тапсырыс пен мәзір логикасын жетілдіруге қатыстым.</li><li data-i18n="projects.dada.contribution3">Пиццаны айналдыратын және басқанда секіретін интерактивті мысық-маскотты интерфейске қостым.</li><li data-i18n="projects.dada.contribution4">Git арқылы командалық кодты біріктіруді, нұсқа қақтығыстарын шешуді және соңғы жинақты дайындауды үйлестірдім.</li></ul>
-<a class="footer-link" href="https://github.com/MereilimSerikkali/DaDa-Pizza-Group-Project" rel="noopener noreferrer" data-i18n="projects.sourceLink">GitHub репозиторийі</a>
-              </div>
-            </div>
-          </article>
+<a class="footer-link" data-i18n="projects.sourceLink" href="https://github.com/MereilimSerikkali/DaDa-Pizza-Group-Project" rel="noopener noreferrer">GitHub репозиторийі</a>
+</div>
+</div>
+</article>
+<article class="project-card" data-category="web" id="project-campus">
+<div aria-hidden="true" class="project-visual visual-campus project-media" data-screenshot-slot="campus">
+<div class="pv pv-campus"><span class="pv-row"></span><span class="pv-row short"></span><span class="pv-row"></span><span class="pv-row short"></span><span class="pv-check"></span></div>
+</div>
+<div class="project-body"><p class="project-category" data-i18n="projects.showcase.web">Веб-әзірлеу</p>
+<h2 data-i18n="projects.campus.title">Зерделі кампус — аудитория тексергіші</h2><span class="team-badge" data-i18n="projects.showcase.prototype">Оқу прототипі</span>
+<p data-i18n="projects.campus.desc">React пен TypeScript негізінде жасалған, кампус аудиторияларының бос тұрғанын тексеретін академиялық веб-прототип.</p>
+<p class="tech-line"><span class="tech-label" data-i18n="projects.techLabel">Технологиялар:</span> React · TypeScript · Vitest · Git</p>
+<button aria-controls="details-campus" aria-expanded="false" class="btn btn-ghost details-btn" data-i18n="projects.detailsBtn" type="button">Толығырақ</button>
+<div class="expander-panel details-panel" hidden="" id="details-campus">
+<h3 data-i18n="projects.campus.overviewTitle">Жоба шолуы</h3>
+<p data-i18n="projects.campus.overview">Кампус аудиторияларының бостығын, сабақ кестесінің ережелерін, брондау валидациясын және автоматтандырылған Vitest тесттерін қамтитын академиялық веб-қосымша прототипі.</p>
+<h3 data-i18n="projects.campus.featuresTitle">Фокус бағыттары</h3>
+<ul class="detail-list">
+<li data-i18n="projects.campus.feature1">Кампус аудиторияларының қолжетімділігі</li>
+<li data-i18n="projects.campus.feature2">Кесте ережелері</li>
+<li data-i18n="projects.campus.feature3">Брондау валидациясы</li>
+<li data-i18n="projects.campus.feature4">Vitest арқылы автоматты тесттер</li>
+</ul>
+<p class="draft-tag" data-i18n="projects.soloBadge">Жеке жоба</p>
+<a class="footer-link"
+   data-i18n="projects.sourceLink"
+   href="https://github.com/ur8b8r8s/Software"
+   target="_blank"
+   rel="noopener noreferrer">
+   GitHub репозиторийі
+</a>
+<h3 class="" data-i18n="projects.showcase.contribution">Менің үлесім</h3><p class="" data-i18n="projects.showcase.campusContribution">Брондау ережелерін, валидацияны және автоматты тесттерді жетілдірдім.</p></div>
+</div>
+</article>
+<article class="project-card" data-category="data" id="project-ml">
+<div aria-hidden="true" class="project-visual visual-ml project-media" data-screenshot-slot="ml">
+<div class="pv pv-ml">
+<svg role="img" viewbox="0 0 200 120">
+<polyline class="ml-line" points="10,100 50,72 90,84 130,44 190,20"></polyline>
+<circle class="ml-dot" cx="50" cy="72" r="4"></circle>
+<circle class="ml-dot" cx="90" cy="84" r="4"></circle>
+<circle class="ml-dot" cx="130" cy="44" r="4"></circle>
+</svg>
 
-          <article class="project-card reveal" id="project-campus">
-            <div class="project-visual visual-campus" aria-hidden="true">
-              <div class="pv pv-campus"><span class="pv-row"></span><span class="pv-row short"></span><span class="pv-row"></span><span class="pv-row short"></span><span class="pv-check"></span></div>
-            </div>
-            <div class="project-body">
-              <h2 data-i18n="projects.campus.title">Зерделі кампус — аудитория тексергіші</h2>
-              <p data-i18n="projects.campus.desc">React пен TypeScript негізінде жасалған, кампус аудиторияларының бос тұрғанын тексеретін академиялық веб-прототип.</p>
-              <p class="tech-line"><span class="tech-label" data-i18n="projects.techLabel">Технологиялар:</span> React · TypeScript · Vitest</p>
-              <button type="button" class="btn btn-ghost details-btn" aria-expanded="false" aria-controls="details-campus" data-i18n="projects.detailsBtn">Толығырақ</button>
-              <div class="expander-panel details-panel" id="details-campus" hidden>
-                <h3 data-i18n="projects.campus.overviewTitle">Жоба шолуы</h3>
-                <p data-i18n="projects.campus.overview">Кампус аудиторияларының бостығын, сабақ кестесінің ережелерін, брондау валидациясын және автоматтандырылған Vitest тесттерін қамтитын академиялық веб-қосымша прототипі.</p>
-                <h3 data-i18n="projects.campus.featuresTitle">Фокус бағыттары</h3>
-                <ul class="detail-list">
-                  <li data-i18n="projects.campus.feature1">Кампус аудиторияларының қолжетімділігі</li>
-                  <li data-i18n="projects.campus.feature2">Кесте ережелері</li>
-                  <li data-i18n="projects.campus.feature3">Брондау валидациясы</li>
-                  <li data-i18n="projects.campus.feature4">Vitest арқылы автоматты тесттер</li>
-                </ul>
-                <p class="draft-tag" data-i18n="projects.soloBadge">Жеке жоба</p>
-                <p class="draft-tag" data-i18n="projects.noSource">Бұл жобаның ашық бастапқы коды қолжетімсіз.</p>
-              </div>
-            </div>
-          </article>
+</div>
+</div>
+<div class="project-body"><p class="project-category" data-i18n="projects.showcase.data">Деректерді талдау</p>
+<div class="project-topline">
+<h2 data-i18n="projects.ml.title">Студент үлгерімінің болжамы</h2>
+<span class="team-badge" data-i18n="projects.teamBadge">Топтық жоба</span>
+</div>
+<p data-i18n="projects.ml.desc">Машиналық оқыту мен статистикалық талдау арқылы студенттер үлгерімін болжауды зерттеген академиялық топтық жоба.</p>
+<p class="tech-line"><span class="tech-label" data-i18n="projects.techLabel">Технологиялар:</span> Python · <span data-i18n="projects.ml.method2">Деректер талдауы</span></p>
+<button aria-controls="details-ml" aria-expanded="false" class="btn btn-ghost details-btn" data-i18n="projects.detailsBtn" type="button">Толығырақ</button>
+<div class="expander-panel details-panel" hidden="" id="details-ml">
+<h3 data-i18n="projects.ml.overviewTitle">Жоба шолуы</h3>
+<p data-i18n="projects.ml.overview">Машиналық оқыту мен статистикалық талдауға негізделген студенттердің оқу үлгерімін болжау академиялық топтық жобасы.</p>
+<h3 data-i18n="projects.ml.methodsTitle">Технологиялар мен әдістер</h3>
+<ul class="detail-list">
+<li data-i18n="projects.ml.method1">Python</li>
+<li data-i18n="projects.ml.method2">Деректер талдауы</li>
+<li data-i18n="projects.ml.method3">Регрессиялық модельдер</li>
+<li data-i18n="projects.ml.method4">Модельдерді бағалау</li>
+</ul>
+<p class="draft-tag" data-i18n="projects.ml.contextLabel">Топтық жоба. Түпнұсқа репозиторий қазір қолжетімсіз.</p>
+<h3 class="" data-i18n="projects.showcase.contribution">Менің үлесім</h3><p class="" data-i18n="projects.showcase.mlContribution">Машиналық оқыту бойынша топтық зерттеуге қатыстым.</p></div>
+</div>
+</article>
+<article class="project-card" data-category="art" id="project-illu">
+<div aria-hidden="true" class="project-visual visual-illustration project-media" data-screenshot-slot="illu">
+<div class="pv pv-illu">
+<svg role="img" viewbox="0 0 200 120">
+<path class="illu-a" d="M40 95 Q 70 30 100 60 T 165 45"></path>
+<circle class="illu-b" cx="70" cy="85" r="18"></circle>
+<rect class="illu-c" height="34" transform="rotate(18 137 72)" width="34" x="120" y="55"></rect>
+</svg>
+</div>
+</div>
+<div class="project-body"><p class="project-category" data-i18n="projects.showcase.art">Шығармашылық</p>
+<h2 data-i18n="projects.illu.title">Цифрлық иллюстрация портфолиосы</h2><span class="team-badge" data-i18n="projects.showcase.original">Авторлық жұмыстар</span>
+<p data-i18n="projects.illu.desc">Кейіпкер дизайны мен визуалды әңгімелеуге бағытталған түпнұсқа цифрлық иллюстрациялар жинағы.</p>
+<p class="tech-line"><span class="tech-label" data-i18n="projects.toolsLabel">Құралдар:</span> Krita · <span class="" data-i18n="projects.showcase.digitalArt">Цифрлық өнер</span></p>
+<button aria-controls="details-illu" aria-expanded="false" class="btn btn-ghost details-btn" data-i18n="projects.detailsBtn" type="button">Толығырақ</button>
+<div class="expander-panel details-panel" hidden="" id="details-illu">
+<h3 data-i18n="projects.illu.overviewTitle">Жоба шолуы</h3>
+<p data-i18n="projects.illu.overview">Кейіпкер дизайны, креативтік композиция және визуалды әңгімелеуге бағытталған түпнұсқа цифрлық иллюстрациялар жинағы.</p>
+<h3 data-i18n="projects.illu.toolsTitle">Құралдар мен бағыттар</h3>
+<ul class="detail-list">
+<li data-i18n="projects.illu.tool1">Krita</li>
+<li data-i18n="projects.illu.tool2">Цифрлық иллюстрация</li>
+<li data-i18n="projects.illu.tool3">Кейіпкер дизайны</li>
+<li data-i18n="projects.illu.tool4">Креативтік композиция</li>
+</ul>
+<p class="draft-tag" data-i18n="projects.illu.contextLabel">Шығармашылық жоба.</p>
+<a class="footer-link" data-i18n="projects.visitCreative" href="./creative.html">Шығармашылық әлем бетіне өту</a>
+<h3 class="" data-i18n="projects.showcase.contribution">Менің үлесім</h3><p class="" data-i18n="projects.showcase.illuContribution">Кейіпкерлер дизайны мен цифрлық иллюстрациялар жасаймын.</p></div>
+</div>
+</article>
+</div>
 
-          <article class="project-card reveal" id="project-ml">
-            <div class="project-visual visual-ml" aria-hidden="true">
-              <div class="pv pv-ml">
-                <svg viewBox="0 0 200 120" role="img">
-                  <polyline points="10,100 50,72 90,84 130,44 190,20" class="ml-line" />
-                  <circle cx="50" cy="72" r="4" class="ml-dot" />
-                  <circle cx="90" cy="84" r="4" class="ml-dot" />
-                  <circle cx="130" cy="44" r="4" class="ml-dot" />
-                </svg>
-              </div>
-            </div>
-            <div class="project-body">
-              <div class="project-topline">
-                <h2 data-i18n="projects.ml.title">Студент үлгерімінің болжамы</h2>
-                <span class="team-badge" data-i18n="projects.teamBadge">Топтық жоба</span>
-              </div>
-              <p data-i18n="projects.ml.desc">Машиналық оқыту мен статистикалық талдау арқылы студенттер үлгерімін болжауды зерттеген академиялық топтық жоба.</p>
-              <p class="tech-line"><span class="tech-label" data-i18n="projects.techLabel">Технологиялар:</span> Python · Деректер талдауы</p>
-              <button type="button" class="btn btn-ghost details-btn" aria-expanded="false" aria-controls="details-ml" data-i18n="projects.detailsBtn">Толығырақ</button>
-              <div class="expander-panel details-panel" id="details-ml" hidden>
-                <h3 data-i18n="projects.ml.overviewTitle">Жоба шолуы</h3>
-                <p data-i18n="projects.ml.overview">Машиналық оқыту мен статистикалық талдауға негізделген студенттердің оқу үлгерімін болжау академиялық топтық жобасы.</p>
-                <h3 data-i18n="projects.ml.methodsTitle">Технологиялар мен әдістер</h3>
-                <ul class="detail-list">
-                  <li data-i18n="projects.ml.method1">Python</li>
-                  <li data-i18n="projects.ml.method2">Деректер талдауы</li>
-                  <li data-i18n="projects.ml.method3">Регрессиялық модельдер</li>
-                  <li data-i18n="projects.ml.method4">Модельдерді бағалау</li>
-                </ul>
-                <p class="draft-tag" data-i18n="projects.ml.contextLabel">Топтық жоба. Түпнұсқа репозиторий қазір қолжетімсіз.</p>
-              </div>
-            </div>
-          </article>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+    <div class="footer-inner">
 
-          <article class="project-card reveal" id="project-illu">
-            <div class="project-visual visual-illustration" aria-hidden="true">
-              <div class="pv pv-illu">
-                <svg viewBox="0 0 200 120" role="img">
-                  <path d="M40 95 Q 70 30 100 60 T 165 45" class="illu-a" />
-                  <circle cx="70" cy="85" r="18" class="illu-b" />
-                  <rect x="120" y="55" width="34" height="34" class="illu-c" transform="rotate(18 137 72)" />
-                </svg>
-              </div>
-            </div>
-            <div class="project-body">
-              <h2 data-i18n="projects.illu.title">Цифрлық иллюстрация портфолиосы</h2>
-              <p data-i18n="projects.illu.desc">Кейіпкер дизайны мен визуалды әңгімелеуге бағытталған түпнұсқа цифрлық иллюстрациялар жинағы.</p>
-              <p class="tech-line"><span class="tech-label" data-i18n="projects.toolsLabel">Құралдар:</span> Krita · Цифрлық өнер</p>
-              <button type="button" class="btn btn-ghost details-btn" aria-expanded="false" aria-controls="details-illu" data-i18n="projects.detailsBtn">Толығырақ</button>
-              <div class="expander-panel details-panel" id="details-illu" hidden>
-                <h3 data-i18n="projects.illu.overviewTitle">Жоба шолуы</h3>
-                <p data-i18n="projects.illu.overview">Кейіпкер дизайны, креативтік композиция және визуалды әңгімелеуге бағытталған түпнұсқа цифрлық иллюстрациялар жинағы.</p>
-                <h3 data-i18n="projects.illu.toolsTitle">Құралдар мен бағыттар</h3>
-                <ul class="detail-list">
-                  <li data-i18n="projects.illu.tool1">Krita</li>
-                  <li data-i18n="projects.illu.tool2">Цифрлық иллюстрация</li>
-                  <li data-i18n="projects.illu.tool3">Кейіпкер дизайны</li>
-                  <li data-i18n="projects.illu.tool4">Креативтік композиция</li>
-                </ul>
-                <p class="draft-tag" data-i18n="projects.illu.contextLabel">Шығармашылық жоба.</p>
-                <a class="footer-link" href="./creative.html" data-i18n="projects.visitCreative">Шығармашылық әлем бетіне өту</a>
-              </div>
-            </div>
-          </article>
+        <div class="footer-col">
+            <span class="wordmark-sm" data-i18n="header.wordmark">
+                Код пен Шығармашылық
+            </span>
+
+            <p class="footer-copy" data-i18n="footer.copy">
+                © 2026
+            </p>
         </div>
 
-        <p class="draft-note" data-i18n="projects.draftNote">Жоба карточкаларындағы сызбалар — түсіндірме иллюстрациялар, нақты скриншоттар емес.</p>
-      </div>
-    </section>
-  </main>
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <div class="footer-col">
-        <span class="wordmark-sm" data-i18n="header.wordmark">Код пен Шығармашылық</span>
-        <p class="footer-copy" data-i18n="footer.copy">© 2026 · Академиялық жоба ретінде жасалған портфолио.</p>
-      </div>
-      <div class="footer-col footer-contact">
-        <span class="footer-title" data-i18n="footer.contactTitle">Байланыс</span>
-        <a class="footer-link footer-contact-link" id="contactEmailLink" href="mailto:" hidden
-          data-i18n="footer.contactLink">Пошта арқылы жазу</a>
-        <p class="footer-contact-notice" id="contactNotice" data-i18n="footer.contactNotice">Жеке байланыс деректері ашық жарияланбайды. Академиялық байланыс университеттің ресми арналары арқылы жүргізіледі.</p>
-      </div>
-      <div class="footer-col footer-actions">
-        <a href="./index.html#privacy" class="footer-link" data-i18n="footer.privacyLink">Құпиялық мәлімдемесі</a>
-        <a href="#main" class="footer-link back-to-top" data-i18n="footer.backToTop">Жоғары</a>
-      </div>
-    </div>
-  </footer>
+        <div class="footer-col footer-actions">
+            <a class="footer-link back-to-top"
+               data-i18n="footer.backToTop"
+               href="#main">
+                Жоғары ↑
+            </a>
+        </div>
 
-  <div id="privacy" class="privacy-modal" hidden>
-    <div class="privacy-backdrop" data-privacy-close></div>
-    <div class="privacy-panel" role="dialog" aria-modal="true" aria-labelledby="privacyTitle">
-      <h2 id="privacyTitle" class="section-title-sm" data-i18n="privacy.title">Құпиялық туралы мәлімдеме</h2>
-      <ul class="privacy-list">
-        <li data-i18n="privacy.p1">Бұл сайт — академиялық және шығармашылық портфолио.</li>
-        <li data-i18n="privacy.p2">Сайт жарнамалық трекерлерді әдейі қолданбайды.</li>
-        <li data-i18n="privacy.p3">Сайтта байланыс пішіні жоқ, сондықтан келушілердің хабарламалары жиналмайды.</li>
-        <li data-i18n="privacy.p4">Тіл және тема қалаулары тек сіздің құрылғыңызда (жергілікті) сақталуы мүмкін.</li>
-        <li data-i18n="privacy.p5">Сайт жеке байланыс деректерін жарияламайды.</li>
-        <li data-i18n="privacy.p6">Хабарламаға сезімтал жеке ақпаратты қоспаңыз.</li>
-        <li data-i18n="privacy.p7">Хостинг және пошта провайдерлері деректерді өз құпиялық саясаттарына сәйкес өңдеуі мүмкін.</li>
-      </ul>
-      <button type="button" class="btn btn-ghost privacy-close" data-privacy-close data-i18n="projects.detailsClose">Жабу</button>
     </div>
-  </div>
-
-  <script type="module" src="./app.js"></script>
-</body>
+</footer>
+<div class="privacy-modal" hidden="" id="privacy">
+<div class="privacy-backdrop" data-privacy-close=""></div>
+<div aria-labelledby="privacyTitle" aria-modal="true" class="privacy-panel" role="dialog">
+<h2 class="section-title-sm" data-i18n="privacy.title" id="privacyTitle">Құпиялық туралы мәлімдеме</h2>
+<ul class="privacy-list">
+<li data-i18n="privacy.p1">Бұл сайт — академиялық және шығармашылық портфолио.</li>
+<li data-i18n="privacy.p2">Сайт жарнамалық трекерлерді әдейі қолданбайды.</li>
+<li data-i18n="privacy.p3">Сайтта байланыс пішіні жоқ, сондықтан келушілердің хабарламалары жиналмайды.</li>
+<li data-i18n="privacy.p4">Тіл және тема қалаулары тек сіздің құрылғыңызда (жергілікті) сақталуы мүмкін.</li>
+<li data-i18n="privacy.p5">Сайт жеке байланыс деректерін жарияламайды.</li>
+<li data-i18n="privacy.p6">Хабарламаға сезімтал жеке ақпаратты қоспаңыз.</li>
+<li data-i18n="privacy.p7">Хостинг және пошта провайдерлері деректерді өз құпиялық саясаттарына сәйкес өңдеуі мүмкін.</li>
+</ul>
+<button class="btn btn-ghost privacy-close" data-i18n="projects.detailsClose" data-privacy-close="" type="button">Жабу</button>
+</div>
+</div>
+<script src="./app.js" type="module"></script>
+<script type="module">
+const filters = document.querySelector('.project-filters');
+const cards = [...document.querySelectorAll('#projectGrid [data-category]')];
+function selectCategory(category) {
+  filters.querySelectorAll('button').forEach(button => {
+    button.setAttribute('aria-pressed', String(button.dataset.projectFilter === category));
+  });
+  cards.forEach(card => { card.hidden = category !== 'all' && card.dataset.category !== category; });
+}
+filters.hidden = false;
+filters.addEventListener('click', event => {
+  const button = event.target.closest('[data-project-filter]');
+  if (button) selectCategory(button.dataset.projectFilter);
+});
+window.addEventListener('hashchange', () => {
+  if (cards.some(card => '#' + card.id === location.hash)) selectCategory('all');
+});
+</script></body>
 </html>
