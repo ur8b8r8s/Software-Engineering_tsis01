@@ -11,6 +11,14 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&amp;family=Inter:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<style>
+.projects-showcase .project-cover { overflow: hidden; padding: 0; background: var(--surface); }
+.projects-showcase .project-cover img { display: block; width: 100%; height: 100%; object-fit: cover; aspect-ratio: 16 / 9; }
+@media (prefers-reduced-motion: no-preference) {
+  .projects-showcase .project-cover img { transition: transform .4s ease; }
+  .projects-showcase .project-cover:hover img { transform: scale(1.03); }
+}
+</style>
 </head>
 <body>
 <a class="skip-link" data-i18n="a11y.skipToContent" href="#main">Негізгі мазмұнға өту</a>
@@ -61,8 +69,8 @@
 <p class="section-lead" data-i18n="projects.showcase.lead">Идеядан іске асыруға дейін — академиялық, техникалық және шығармашылық жобаларымның жинағы.</p>
 <div aria-label="Жобаларды санат бойынша сүзу" class="project-filters" data-i18n-attr="aria-label:projects.showcase.filterLabel" hidden="" role="group"><button aria-pressed="true" class="project-filter" data-i18n="projects.showcase.all" data-project-filter="all" type="button">Барлығы</button><button aria-pressed="false" class="project-filter" data-i18n="projects.showcase.web" data-project-filter="web" type="button">Веб-әзірлеу</button><button aria-pressed="false" class="project-filter" data-i18n="projects.showcase.game" data-project-filter="game" type="button">Ойын әзірлеу</button><button aria-pressed="false" class="project-filter" data-i18n="projects.showcase.data" data-project-filter="data" type="button">Деректерді талдау</button><button aria-pressed="false" class="project-filter" data-i18n="projects.showcase.art" data-project-filter="art" type="button">Шығармашылық</button></div><div class="project-grid" id="projectGrid">
 <article class="project-card" data-category="game" id="project-ward">
-<div aria-hidden="true" class="project-visual visual-ward project-media" data-screenshot-slot="ward">
-<div class="pv pv-ward"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+<div class="project-visual project-media project-cover" data-screenshot-slot="ward">
+<img src="./assets/projects/5.png" alt="WARD 0 — AI concept art" loading="lazy" width="1648" height="928">
 </div>
 <div class="project-body"><p class="project-category" data-i18n="projects.showcase.featured">Басты жоба</p>
 <div class="project-topline">
@@ -89,15 +97,8 @@
 </div>
 </article>
 <article class="project-card" data-category="web" id="project-dada">
-<div aria-hidden="true" class="project-visual visual-dada project-media" data-screenshot-slot="dada">
-<div class="pv pv-dada">
-<svg role="img" viewbox="0 0 200 120">
-<path class="dada-crust" d="M60 100 A45 45 0 0 1 140 100 Z"></path>
-<circle class="dada-top" cx="85" cy="85" r="7"></circle>
-<circle class="dada-top" cx="112" cy="78" r="6"></circle>
-<circle class="dada-top2" cx="100" cy="92" r="5"></circle>
-</svg>
-</div>
+<div class="project-visual project-media project-cover" data-screenshot-slot="dada">
+<img src="./assets/projects/2.png" alt="DaDa Pizza — AI concept art" loading="lazy" width="1648" height="928">
 </div>
 <div class="project-body"><p class="project-category" data-i18n="projects.showcase.web">Веб-әзірлеу</p>
 <div class="project-topline">
@@ -134,8 +135,8 @@
 </div>
 </article>
 <article class="project-card" data-category="web" id="project-campus">
-<div aria-hidden="true" class="project-visual visual-campus project-media" data-screenshot-slot="campus">
-<div class="pv pv-campus"><span class="pv-row"></span><span class="pv-row short"></span><span class="pv-row"></span><span class="pv-row short"></span><span class="pv-check"></span></div>
+<div class="project-visual project-media project-cover" data-screenshot-slot="campus">
+<img src="./assets/projects/4.png" alt="Smart Campus Room Checker — AI concept art" loading="lazy" width="1648" height="928">
 </div>
 <div class="project-body"><p class="project-category" data-i18n="projects.showcase.web">Веб-әзірлеу</p>
 <h2 data-i18n="projects.campus.title">Зерделі кампус — аудитория тексергіші</h2><span class="team-badge" data-i18n="projects.showcase.prototype">Оқу прототипі</span>
@@ -164,16 +165,8 @@
 </div>
 </article>
 <article class="project-card" data-category="data" id="project-ml">
-<div aria-hidden="true" class="project-visual visual-ml project-media" data-screenshot-slot="ml">
-<div class="pv pv-ml">
-<svg role="img" viewbox="0 0 200 120">
-<polyline class="ml-line" points="10,100 50,72 90,84 130,44 190,20"></polyline>
-<circle class="ml-dot" cx="50" cy="72" r="4"></circle>
-<circle class="ml-dot" cx="90" cy="84" r="4"></circle>
-<circle class="ml-dot" cx="130" cy="44" r="4"></circle>
-</svg>
-
-</div>
+<div class="project-visual project-media project-cover" data-screenshot-slot="ml">
+<img src="./assets/projects/1.png" alt="Student Performance Prediction — AI concept art" loading="lazy" width="1648" height="928">
 </div>
 <div class="project-body"><p class="project-category" data-i18n="projects.showcase.data">Деректерді талдау</p>
 <div class="project-topline">
@@ -198,14 +191,8 @@
 </div>
 </article>
 <article class="project-card" data-category="art" id="project-illu">
-<div aria-hidden="true" class="project-visual visual-illustration project-media" data-screenshot-slot="illu">
-<div class="pv pv-illu">
-<svg role="img" viewbox="0 0 200 120">
-<path class="illu-a" d="M40 95 Q 70 30 100 60 T 165 45"></path>
-<circle class="illu-b" cx="70" cy="85" r="18"></circle>
-<rect class="illu-c" height="34" transform="rotate(18 137 72)" width="34" x="120" y="55"></rect>
-</svg>
-</div>
+<div class="project-visual project-media project-cover" data-screenshot-slot="illu">
+<img src="./assets/projects/3.png" alt="Digital Illustration — AI concept art" loading="lazy" width="1648" height="928">
 </div>
 <div class="project-body"><p class="project-category" data-i18n="projects.showcase.art">Шығармашылық</p>
 <h2 data-i18n="projects.illu.title">Цифрлық иллюстрация портфолиосы</h2><span class="team-badge" data-i18n="projects.showcase.original">Авторлық жұмыстар</span>
