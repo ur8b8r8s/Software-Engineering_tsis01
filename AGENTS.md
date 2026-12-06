@@ -1,129 +1,44 @@
 # AGENTS.md — Collaboration Guide
 
-## Project scope
+## Scope and architecture
 
-Static, single-page, multilingual personal portfolio for an academic Software
-Engineering project. Plain HTML/CSS/JavaScript only. No frameworks, no
-backend, no database, no third-party services beyond the Google Fonts CDN.
-Vite is present strictly as **development tooling** (dev server + production
-bundler); it is not an application framework and nothing from it ships to the
-browser at runtime beyond the site's own static files.
+Seven-page static academic portfolio (Home, Education, Skills, Projects, Achievements, Creative, Plans). HTML5, CSS3, vanilla JavaScript. Vite is development-only tooling. No backend, database, frontend framework or runtime dependencies.
 
-## Architecture
+- HTML pages: semantic markup, shared navigation and footer, unique active page.
+- styles.css: responsive layout, light and dark themes, reduced motion.
+- translations.js: plain-text kk/ru/en dictionaries; default kk.
+- app.js: translations, theme, local preferences, mobile menu, expanders, gallery lightbox and privacy dialog.
+- assets/: approved local media only.
 
-- `index.html` — all markup and section structure; translatable nodes are
-  marked with `data-i18n` / `data-i18n-attr`.
-- `styles.css` — all presentation; themes are driven by the `data-theme`
-  attribute on `<html>` with CSS custom properties. Mobile-first responsive
-  rules; tablet breakpoint at 640px, desktop at 960px.
-- `translations.js` — one dictionary object per language (`kk`, `ru`, `en`)
-  plus `SUPPORTED_LANGS` and `DEFAULT_LANG` (`kk`). Values are plain text.
-- `app.js` — behavior: safe storage helpers, language and theme switching,
-  mobile navigation, IntersectionObserver reveal, contact form validation and
-  mailto draft preparation. Single `init()` entry point; no module-level
-  mutable globals besides the small `state` object.
+## Commands
 
-## Coding conventions
+- npm ci: install locked dependencies.
+- npm run dev: development server.
+- npm run build: production output in dist/.
+- npm run preview: preview production output.
 
-- Semantic HTML; every interactive element is keyboard accessible.
-- All new user-visible strings must be added to **all three** languages in
-  `translations.js` and referenced via `data-i18n` keys.
-- DOM writes for text use `textContent`; `innerHTML` is forbidden for
-  untrusted or dynamic content.
-- Event listeners are attached once inside `init()` or section initializers.
-- ES-module JavaScript in the browser (`app.js` imports `translations.js`);
-  consistent 2-space indentation.
-- CSS: custom properties for all colors; spacing on the 8px scale.
+## Conventions and safeguards
 
-## Functional requirements (preserve these IDs)
+Use semantic HTML, keyboard-operable controls, visible focus and meaningful labels. Keep language keys consistent across all three dictionaries; use textContent for dynamic text, not HTML injection. Keep localStorage limited to portfolio:lang and portfolio:theme. Preserve all seven Vite inputs. Do not invent achievements, metrics, roles or project links. Do not publish private contacts, school identifiers, secrets or private social accounts. Maintain explicit disclosures for decorative visuals rather than presenting them as original work. No trackers or unnecessary packages. Review changes before manual commit; do not publish or push automatically. Do not fabricate test results.
 
-- FR-01 Personal introduction displayed on the home/hero section.
-- FR-02 Educational background (two entries, Information Systems focus).
-- FR-03 Skills, selected coursework.
-- FR-04 Four projects: WARD 0, Smart Campus Room Checker, Student Performance
-  Prediction (clearly marked team project), Digital Illustration Portfolio.
-- FR-05 Verified achievements/extracurriculars only — neutral empty state
-  until the owner supplies approved content.
-- FR-06 Creative interests with gallery placeholder for original artwork.
-- FR-07 Future plans section.
-- FR-08 Complete kk/ru/en localization including labels, errors, a11y labels,
-  meta title/description; `lang` attribute updated dynamically.
-- FR-09 Light (default) and dark themes with accessible toggle.
-- FR-10 Valid language and theme preferences persisted when storage is
-  available; invalid values and unavailable storage handled gracefully.
-- FR-11 Contact form validation (required fields, email format, message
-  length 20–2000), accessible localized errors, values preserved across
-  language/theme switches, input never stored, no "message sent" claims,
-  mailto draft only when a recipient is configured.
-- FR-12 Accessible navigation: sticky header, anchor links, mobile menu,
-  skip-to-content link, visible focus indicators.
+## Acceptance criteria
 
-## Non-functional requirements
+- **AC-01 — FR-01, FR-02, FR-03**: Given that the website is open, When I navigate to the education and skills sections, Then I can view the introduction, university, major, previous education, skills and selected coursework.
+- **AC-02 — FR-04, FR-05**: Given that the website is open, When I navigate to projects and achievements, Then I can view accurate project descriptions, achievements and extracurricular activities.
+- **AC-03 — FR-06, FR-07**: Given that the website is open, When I navigate to the creative and future plans sections, Then I can view approved creative content, interests and career plans.
+- **AC-04 — FR-08**: Given that no language preference has been saved, When I open the website, Then Kazakh is displayed by default.
+- **AC-05 — FR-08**: Given that the website is open, When I select Kazakh, Russian or English, Then all essential content, controls, metadata and the HTML language attribute update correctly while the current page and theme are preserved.
+- **AC-06 — FR-09**: Given that the website is open, When I activate the theme toggle, Then the website changes its visual theme without losing content or interaction state.
+- **AC-07 — FR-10, NFR-09**: Given that a valid language and theme preference has been selected, When I reload the website or navigate to another page, Then the selected preferences are restored when storage is available, or safe defaults are applied when storage fails.
+- **AC-08 — FR-11**: Given that I am on any main page, When I reach the footer using the keyboard or a pointer, Then I can identify the academic contact information and read the localized privacy statement without entering personal information.
+- **AC-09 — FR-11**: A mailto link is enabled only if a safe, approved professional recipient is configured. Otherwise an explicit privacy notice is displayed; no message is claimed sent.
+- **AC-10 — NFR-01, NFR-02**: Given a supported mobile viewport, When I navigate through the website, Then all essential content and controls remain readable and usable without unintended horizontal scrolling.
+- **AC-11 — FR-12, NFR-03**: Given that I am using keyboard navigation, When I move through interactive elements, Then all essential controls are reachable, focus indicators are visible, the skip link works and navigation opens the correct page with an active-page indicator.
+- **AC-12 — NFR-03**: Given either visual theme, When accessibility checks are performed, Then normal text meets the defined contrast requirement and meaningful images have appropriate alternative text.
+- **AC-13 — NFR-04, NFR-05**: Given that the website is publicly deployed, When its source and network behavior are reviewed, Then HTTPS is available and no sensitive information, exposed credentials or unnecessary trackers are identified.
+- **AC-14 — NFR-06, NFR-08**: Given the deployed website, When performance and browser compatibility checks are performed, Then the website meets the documented performance target and essential features function in the selected browsers.
+- **AC-15 — NFR-07**: Given access to the source repository, When the implementation is inspected, Then structure, styling, translation data and application behavior are separated into appropriate files.
+- **AC-16 — NFR-09**: Given that localStorage is blocked or contains invalid values, When the website loads, Then the website remains functional and uses Kazakh and light mode as safe defaults.
 
-- NFR-01 No horizontal overflow from 320px to 1920px.
-- NFR-02 Clear navigation and readable content.
-- NFR-03 WCAG 2.2 AA principles: semantics, keyboard support, contrast,
-  `prefers-reduced-motion` respected, descriptive alt text/labels.
-- NFR-04 Minimal personal data; no private photos, identifiers, or private
-  social links.
-- NFR-05 HTTPS-ready; input validated; no secrets in the repo.
-- NFR-06 Minimal dependencies; target mobile Lighthouse ≥ 90 (unverified).
-- NFR-07 Structure, styling, translations and behavior separated; reusable
-  functions; meaningful names.
-- NFR-08 Modern Chrome, Firefox and mobile browsers.
-- NFR-09 Invalid preferences, unavailable storage and missing optional
-  resources degrade gracefully.
-
-## Instructions to preserve existing behavior
-
-- Do not remove requirement IDs, translation keys, or element IDs referenced
-  by `app.js` (`themeToggle`, `navToggle`, `mainNav`, `contactForm`,
-  `cf-name`, `cf-email`, `cf-message`, `privacyLink`, `backToTop`).
-- Keep `translations.js` values plain text; never put HTML in them.
-- Keep the default language `kk` and default theme `light`.
-- Keep localStorage limited to language and theme keys.
-- Do not add libraries, trackers, analytics, or backend calls.
-
-## Testing and verification expectations
-
-Before delivering changes, verify manually:
-
-- Both themes render with sufficient contrast; toggle persists after reload.
-- All three languages render completely; switching never reloads the page,
-  never clears form input, and never resets the theme.
-- Navigation anchors scroll to the correct sections; mobile menu opens,
-  closes, and closes on Escape and on link activation.
-- Form validation messages appear in the current language and are announced
-  via `role="alert"`.
-- Page works with JavaScript disabled for content reading (translations
-  default to Kazakh in markup).
-- No horizontal overflow at 320px, 768px, and 1440px widths.
-
-Do not fabricate test results, Lighthouse scores, or deployment status.
-
-## Privacy restrictions
-
-- Never publish real email addresses, phone numbers, private social media, or
-  personal photographs.
-- Never persist contact form input anywhere.
-- Never claim a message was sent successfully.
-- The contact recipient in `app.js` (`CONTACT_RECIPIENT`) may only be set to
-  an address explicitly approved by the site owner.
-
-## Development commands (Vite is tooling, not a framework)
-
-- `npm run dev` — start the Vite development server (`vite --host 0.0.0.0`).
-- `npm run build` — production build into `dist/`.
-- `npm run preview` — serve the production build.
-
-Do not add React, Angular, Vue, TypeScript, or any other framework or
-runtime dependency. Keep Vite as the single dev-only dependency.
-
-## Content rules
-
-- Do not invent institution names, dates, qualifications, grades, awards,
-  certificates, project metrics, completion dates, GitHub links, or external
-  demos.
-- Treat all personal and project content as draft until the owner verifies it;
-  keep draft markers in place.
-- Do not add unnecessary dependencies or build steps.
+## Verification
+Run production build; verify all pages, language metadata, navigation, both themes, keyboard controls, 320/768/1440px layouts, privacy and lightbox close behavior. Record actual results and unresolved limitations.
