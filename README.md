@@ -193,6 +193,19 @@ Third-party resources are documented in THIRD_PARTY_LICENSES.md.
 - Dynamically loaded media requires an additional production preparation step.
 - Further accessibility and browser compatibility improvements remain possible.
 
+## Architecture and Design Documentation
+
+Project architecture diagrams and interface wireframes are available in the [docs/diagrams](docs/diagrams/) directory.
+
+The documentation includes:
+
+- Website sitemap.
+- Desktop and mobile wireframes.
+- Language switching sequence diagram.
+- System component diagram.
+
+Editable Mermaid source files are provided to support maintainability and future architectural changes.
+
 ## Future Improvements
 
 - Automate production asset inclusion.
