@@ -55,7 +55,22 @@
     "home": {
       "kicker": "Кіріспе",
       "title": "Код пен шығармашылық арасында",
-      "intro": "Мен ақпараттық жүйелер мамандығының 3-курс студентімін. Бағдарламалау мен цифрлық өнерге қызығамын және технологияны шығармашылықпен ұштастыруды ұнатамын.",
+      "intro": "Менің атым Құдайберген Айша. Мен Қазақстан-Британ техникалық университетінің Инженерия және ақпараттық технологиялар мектебінде «Ақпараттық жүйелер» бағытында оқимын.",
+      "intro2": "Бұл сайт — менің жеке портфолиом: академиялық тәжірибемді, IT-жобаларым мен шығармашылық қызығушылықтарымды біріктіреді. Мұнда жұмыстарым мен кәсіби дамуымды үш тілде — қазақ, орыс және ағылшын тілдерінде — бөлісемін.",
+      "currentTitle": "Ағымдағы жоба",
+      "currentStatus": "Әзірленуде",
+      "currentDesc": "Unity-де әзірленіп жатқан атмосфералық психологиялық хоррор ойыны. Жоба пиксель-арт визуалын, интерактивті әңгімелеуді және ортаны зерттеу механикаларын біріктіреді.",
+      "currentBtn": "Жобаны қарау →",
+      "contactKicker": "Байланыста болайық",
+      "contactTitle": "Мағыналы бір нәрсе жасайық.",
+      "contactDesc": "Академиялық жобалар, шығармашылық бірлескен жұмыстар және кәсіби мүмкіндіктер бойынша хабарласуға болады.",
+      "cardLabel": "Outlook",
+      "cardAria": "Байланыс картасы",
+      "getInTouch": "Байланысу",
+      "copyBtn": "Көшіру",
+      "copied": "Көшірілді!",
+      "copyAria": "Электрондық пошта мекенжайын көшіру",
+      "copyFail": "Көшіру мүмкін болмады. Мекенжайды қолмен таңдаңыз.",
       "ctaProjects": "Жобаларды көру",
       "ctaCreative": "Шығармашылық әлем",
       "previewTitle": "Сайттың негізгі бөлімдері"
@@ -63,57 +78,117 @@
     "education": {
       "kicker": "Бөлім 01",
       "title": "Білім жолым",
-      "lead": "Мектептен университетке дейінгі академиялық жол. Детальдарды көру үшін жазбаларды ашыңыз.",
+      "lead": "Мектептен университетке дейінгі білім жолым технологияларды тереңірек түсінуге, практикалық тәжірибе жинауға және кәсіби дағдыларымды дамытуға мүмкіндік береді.",
       "uni": {
         "title": "Қазақстан-Британ техникалық университеті (ҚБТУ)",
         "meta": "2024–2028 · Ақпараттық жүйелер · 3-курс",
         "summary": "Ақпараттық жүйелер бағытындағы оқу.",
         "detailsTitle": "Детальдар",
-        "body": "Ақпараттық технологиялар және инженерия мектебінде ақпараттық жүйелер мамандығы бойынша білім алып жүрмін."
+        "body": "Ақпараттық технологиялар және инженерия мектебінде «Ақпараттық жүйелер» мамандығы бойынша білім алып жүрмін. Теориялық білімді бағдарламалық жобаларда қолданамын.",
+        "status": "Қазір оқып жүрмін"
       },
       "prev": {
         "title": "Мектеп-гимназия",
         "meta": "2013–2024 · Жалпы орта білім",
         "summary": "Негізгі орта білім.",
-        "body": "2024 жылы мектепті үздік аяқтадым."
-      }
-    },
-    "skills": {
-      "kicker": "Бөлім 02",
-      "title": "Құралдар мен бағыттар",
-      "lead": "Техникалық, шығармашылық және тілдік дағдыларым.",
-      "programming": {
-        "title": "Бағдарламалау"
+        "body": "2024 жылы мектепті үздік аяқтап, «Алтын белгі» белгісін алдым.",
+        "award": "Алтын белгі",
+        "awardNote": "Оқудағы үздік жетістік · 2024"
       },
-      "web": {
-        "title": "Веб-әзірлеу"
-      },
-      "game": {
-        "title": "Ойын әзірлеу"
-      },
-      "tools": {
-        "title": "Дерекқорлар және әзірлеу құралдары"
-      },
-      "creative": {
-        "title": "Шығармашылық дағдылар",
-        "illustration": "Цифрлық иллюстрация",
-        "visualDesign": "Визуалды дизайн",
-        "storytelling": "Визуалды әңгіме"
-      },
-      "coursework": {
-        "title": "Таңдалған оқу бағыттары",
-        "fundamentals": "Бағдарламалау негіздері",
+      "subjects": {
+        "title": "Оқу бағыттары",
         "se": "Бағдарламалық инженерия",
-        "is": "Ақпараттық жүйелер"
+        "db": "Дерекқорлар",
+        "web": "Веб-әзірлеу",
+        "cyber": "Киберқауіпсіздік",
+        "data": "Деректерді талдау",
+        "game": "Ойын әзірлеу"
       },
-      "languages": {
-        "title": "Тілдік дағдылар",
-        "kk": "Қазақ тілі",
-        "ru": "Орыс тілі",
-        "en": "Ағылшын тілі",
-        "note": "Қазақ, орыс және ағылшын тілдерін еркін меңгергенмін."
+      "beyond": {
+        "title": "Аудиториядан тыс даму",
+        "practical": {
+          "title": "Практикалық оқу",
+          "body": "Теориялық білімді нақты жобаларда қолдану."
+        },
+        "team": {
+          "title": "Командалық жұмыс",
+          "body": "Бірлескен әзірлеу және оқу жобалары."
+        },
+        "independent": {
+          "title": "Өздігінен білім алу",
+          "body": "Жаңа технологияларды өз бетімше зерттеу."
+        },
+        "interdisciplinary": {
+          "title": "Пәнаралық тәсіл",
+          "body": "Технология, бизнес және шығармашылықты ұштастыру."
+        }
       }
     },
+
+    "skills": {
+  "kicker": "Бөлім 02",
+  "title": "Құралдар мен бағыттар",
+  "lead": "Менің дағдыларым бағдарламалауды, интерактивті қосымшаларды әзірлеуді және цифрлық шығармашылықты біріктіреді. Техникалық білімімді функционалды әрі көркем цифрлық өнімдер жасауға қолдануға ұмтыламын.",
+
+  "applied": "Жобаларда қолданылуы",
+
+  "programming": {
+    "title": "Бағдарламалау",
+    "desc": "Алгоритмдік ойлау, деректер құрылымдары, есептерді шешу және объектіге бағытталған бағдарламалау.",
+    "applied": "Python тілін деректерді талдау және академиялық жобаларды орындау үшін қолданамын."
+  },
+
+  "web": {
+    "title": "Веб-әзірлеу",
+    "desc": "Бейімделгіш интерфейстерді, интерактивті веб-қосымшаларды әзірлеу және клиенттік бөлікті серверлік бөлікпен біріктіру.",
+    "applied": "Angular, TypeScript, Django және REST API технологияларын академиялық веб-жобаларда қолдандым."
+  },
+
+  "game": {
+    "title": "Ойын әзірлеу",
+    "desc": "Ойын механикаларын, кейіпкер анимацияларын, интерактивті диалогтар мен атмосфералық орталарды әзірлеу.",
+    "applied": "Unity және C# көмегімен WARD 0 атты жеке ойын жобамды әзірлеп жүрмін."
+  },
+
+  "tools": {
+    "title": "Дерекқорлар және әзірлеу құралдары",
+    "desc": "Реляциялық дерекқорлармен жұмыс, SQL сұраныстары, нұсқаларды бақылау және командалық әзірлеу.",
+    "applied": "Git және GitHub құралдарын жобаларды басқару, кодты біріктіру және командалық жұмысты ұйымдастыру үшін қолданамын."
+  },
+
+  "creative": {
+    "title": "Шығармашылық дағдылар",
+    "desc": "Кейіпкерлер дизайны, көркем композиция, цифрлық иллюстрация және визуалды әңгімелеу.",
+    "illustration": "Цифрлық иллюстрация",
+    "visualDesign": "Визуалды дизайн",
+    "storytelling": "Визуалды әңгімелеу",
+    "applied": "Шығармашылық дағдыларымды цифрлық суреттер мен ойын жобаларының визуалды бөлігін әзірлеуде қолданамын."
+  },
+
+  "analytics": {
+    "title": "Деректерді талдау",
+    "desc": "Деректерді өңдеу, статистикалық талдау, визуализация және машиналық оқыту модельдерін бағалау.",
+    "applied": "Студенттердің оқу үлгерімін болжауға арналған академиялық топтық жобаға қатыстым."
+  },
+
+  "languages": {
+    "kicker": "Қарым-қатынас",
+    "title": "Тілдік дағдылар",
+    "kk": "Қазақ тілі",
+    "ru": "Орыс тілі",
+    "en": "Ағылшын тілі",
+    "fluent": "Еркін меңгерген",
+    "note": "Қазақ, орыс және ағылшын тілдерін еркін меңгергенмін. Бұл халықаралық білім беру ресурстарымен, техникалық құжаттамамен және түрлі ортадағы адамдармен жұмыс істеуге мүмкіндік береді."
+  },
+
+  "focus": {
+    "kicker": "Қазіргі даму бағыты",
+    "title": "Веб-әзірлеу",
+    "desc": "Қазіргі уақытта заманауи веб-қосымшаларды әзірлеуге, frontend пен backend интеграциясына, REST API, пайдаланушы интерфейстерін жобалауға және ыңғайлы цифрлық тәжірибе жасауға ерекше көңіл бөлемін.",
+    "responsive": "Бейімделгіш дизайн",
+    "cta": "Жобаларды көру"
+  }
+},
     "projects": {
       "kicker": "Бөлім 03",
       "title": "Таңдалған жобалар",
@@ -326,7 +401,22 @@
     "home": {
       "kicker": "Вступление",
       "title": "Между кодом и творчеством",
-      "intro": "Я студентка третьего курса специальности «Информационные системы». Интересуюсь программированием и цифровым искусством, люблю сочетать технологии и творчество.",
+      "intro": "Меня зовут Кудайберген Айша. Я учусь на направлении «Информационные системы» в Школе инженерии и информационных технологий Казахстанско-Британского технического университета.",
+      "intro2": "Этот сайт — моё персональное портфолио, объединяющее академический опыт, IT-проекты и творческие интересы. Здесь я делюсь своими работами и профессиональным развитием на трёх языках: казахском, русском и английском.",
+      "currentTitle": "Текущий проект",
+      "currentStatus": "В разработке",
+      "currentDesc": "Атмосферная психологическая хоррор-игра, которая разрабатывается в Unity. Проект сочетает пиксель-арт визуал, интерактивное повествование и механики исследования.",
+      "currentBtn": "Подробнее о проекте →",
+      "contactKicker": "Давайте будем на связи",
+      "contactTitle": "Давайте создадим что-то значимое.",
+      "contactDesc": "Пишите по поводу академических проектов, творческих коллабораций и профессиональных возможностей.",
+      "cardLabel": "Outlook",
+      "cardAria": "Контактная карточка",
+      "getInTouch": "Связаться",
+      "copyBtn": "Копировать",
+      "copied": "Скопировано!",
+      "copyAria": "Скопировать адрес электронной почты",
+      "copyFail": "Не удалось скопировать. Выделите адрес вручную.",
       "ctaProjects": "Посмотреть проекты",
       "ctaCreative": "Творческий мир",
       "previewTitle": "Основные разделы сайта"
@@ -334,21 +424,53 @@
     "education": {
       "kicker": "Раздел 01",
       "title": "Путь в образовании",
-      "lead": "Академический путь от школы к университету. Откройте запись, чтобы увидеть детали.",
+      "lead": "Мой путь от школы к университету помогает глубже понимать технологии, приобретать практический опыт и развивать профессиональные навыки.",
       "uni": {
         "title": "Казахстанско-Британский технический университет (КБТУ)",
         "meta": "2024–2028 · Информационные системы · 3-й курс",
         "summary": "Обучение по направлению «Информационные системы».",
         "detailsTitle": "Детали",
-        "body": "Учусь по специальности «Информационные системы» в Школе информационных технологий и инженерии."
+        "body": "Учусь по специальности «Информационные системы» в Школе информационных технологий и инженерии. Применяю теоретические знания в программных проектах.",
+        "status": "В процессе обучения"
       },
       "prev": {
         "title": "Школа-гимназия",
         "meta": "2013–2024 · Среднее образование",
         "summary": "Общее среднее образование.",
-        "body": "В 2024 году окончила школу с отличием."
+        "body": "В 2024 году окончила школу с отличием, получив знак «Алтын белгі».",
+        "award": "Алтын белгі",
+        "awardNote": "За отличные успехи в учёбе · 2024"
+      },
+      "subjects": {
+        "title": "Направления обучения",
+        "se": "Программная инженерия",
+        "db": "Базы данных",
+        "web": "Веб-разработка",
+        "cyber": "Кибербезопасность",
+        "data": "Анализ данных",
+        "game": "Разработка игр"
+      },
+      "beyond": {
+        "title": "За пределами аудитории",
+        "practical": {
+          "title": "Практическое обучение",
+          "body": "Применение теоретических знаний в реальных проектах."
+        },
+        "team": {
+          "title": "Командная работа",
+          "body": "Совместная разработка и академические проекты."
+        },
+        "independent": {
+          "title": "Самостоятельное развитие",
+          "body": "Самостоятельное изучение новых технологий."
+        },
+        "interdisciplinary": {
+          "title": "Междисциплинарный подход",
+          "body": "Объединение технологий, бизнеса и творчества."
+        }
       }
     },
+
     "skills": {
       "kicker": "Раздел 02",
       "title": "Инструменты и направления",
@@ -597,7 +719,22 @@
     "home": {
       "kicker": "Introduction",
       "title": "Between Code and Creativity",
-      "intro": "I am a third-year Information Systems student interested in programming and digital art. I enjoy combining technology and creativity.",
+      "intro": "My name is Kudaibergen Aisha. I study Information Systems at the School of Engineering and Information Technology at Kazakh-British Technical University.",
+      "intro2": "This website is my personal portfolio, bringing together my academic experience, IT projects and creative interests. Here I share my work and professional growth in three languages: Kazakh, Russian and English.",
+      "currentTitle": "Current Project",
+      "currentStatus": "In Development",
+      "currentDesc": "An atmospheric psychological horror game currently in development using Unity. The project combines pixel-art visuals, interactive storytelling and exploration mechanics.",
+      "currentBtn": "Explore Project →",
+      "contactKicker": "Let's Connect",
+      "contactTitle": "Let's create something meaningful.",
+      "contactDesc": "Reach out about academic projects, creative collaborations and professional opportunities.",
+      "cardLabel": "Outlook",
+      "cardAria": "Contact card",
+      "getInTouch": "Get in touch",
+      "copyBtn": "Copy email",
+      "copied": "Copied!",
+      "copyAria": "Copy email address",
+      "copyFail": "Copying failed. Please select the address manually.",
       "ctaProjects": "Explore Projects",
       "ctaCreative": "Creative World",
       "previewTitle": "Main sections of the website"
@@ -605,21 +742,53 @@
     "education": {
       "kicker": "Section 01",
       "title": "Academic Path",
-      "lead": "The academic path from school to university. Open an entry to reveal its details.",
+      "lead": "My journey from school to university helps me deepen my understanding of technology, gain practical experience and develop professional skills.",
       "uni": {
         "title": "Kazakh-British Technical University (KBTU)",
         "meta": "2024–2028 · Information Systems · Year 3",
         "summary": "Studies in the Information Systems focus.",
         "detailsTitle": "Details",
-        "body": "I study Information Systems at the School of Information Technology and Engineering."
+        "body": "I study Information Systems at the School of Information Technology and Engineering, applying theoretical knowledge in software projects.",
+        "status": "Currently studying"
       },
       "prev": {
         "title": "Gymnasium school",
         "meta": "2013–2024 · General secondary education",
         "summary": "General secondary education.",
-        "body": "I graduated from school with honors in 2024."
+        "body": "In 2024, I graduated from school with distinction, receiving the Altyn Belgi award.",
+        "award": "Altyn Belgi",
+        "awardNote": "Academic excellence · 2024"
+      },
+      "subjects": {
+        "title": "Areas of study",
+        "se": "Software Engineering",
+        "db": "Databases",
+        "web": "Web Development",
+        "cyber": "Cybersecurity",
+        "data": "Data Analytics",
+        "game": "Game Development"
+      },
+      "beyond": {
+        "title": "Beyond the Classroom",
+        "practical": {
+          "title": "Practical Learning",
+          "body": "Applying theoretical knowledge in real projects."
+        },
+        "team": {
+          "title": "Teamwork",
+          "body": "Collaborative development and academic projects."
+        },
+        "independent": {
+          "title": "Independent Learning",
+          "body": "Exploring new technologies independently."
+        },
+        "interdisciplinary": {
+          "title": "Interdisciplinary Thinking",
+          "body": "Combining technology, business and creativity."
+        }
       }
     },
+
     "skills": {
       "kicker": "Section 02",
       "title": "Tools and Directions",
@@ -816,6 +985,152 @@
     }
   }
 };
-  window.SUPPORTED_LANGS = ['kk','ru','en'];
+   // Updated Skills page — Russian translations
+  window.TRANSLATIONS.ru.skills = {
+    "kicker": "Раздел 02",
+    "title": "Инструменты и направления",
+    "lead": "Мои навыки объединяют программирование, разработку интерактивных приложений и цифровое творчество. Стремлюсь применять технические знания для создания функциональных и эстетичных цифровых продуктов.",
+
+    "applied": "Применение в проектах",
+
+    "programming": {
+      "title": "Программирование",
+      "desc": "Алгоритмическое мышление, структуры данных, решение задач и объектно-ориентированное программирование.",
+      "applied": "Использую Python для анализа данных и выполнения академических проектов."
+    },
+
+    "web": {
+      "title": "Веб-разработка",
+      "desc": "Создание адаптивных интерфейсов, интерактивных веб-приложений и интеграция клиентской и серверной частей.",
+      "applied": "Применяла Angular, TypeScript, Django и REST API в академических веб-проектах."
+    },
+
+    "game": {
+      "title": "Разработка игр",
+      "desc": "Разработка игровых механик, анимаций персонажей, интерактивных диалогов и атмосферного окружения.",
+      "applied": "Разрабатываю собственный игровой проект WARD 0 с использованием Unity и C#."
+    },
+
+    "tools": {
+      "title": "Базы данных и инструменты разработки",
+      "desc": "Работа с реляционными базами данных, SQL-запросами, системами контроля версий и инструментами командной разработки.",
+      "applied": "Использую Git и GitHub для управления проектами, объединения кода и организации командной работы."
+    },
+
+    "creative": {
+      "title": "Творческие навыки",
+      "desc": "Дизайн персонажей, художественная композиция, цифровая иллюстрация и визуальное повествование.",
+      "illustration": "Цифровая иллюстрация",
+      "visualDesign": "Визуальный дизайн",
+      "storytelling": "Визуальный сторителлинг",
+      "applied": "Применяю творческие навыки при создании цифровых иллюстраций и разработке визуальной составляющей игровых проектов."
+    },
+
+    "analytics": {
+      "title": "Анализ данных",
+      "desc": "Обработка данных, статистический анализ, визуализация и оценка моделей машинного обучения.",
+      "applied": "Участвовала в академическом командном проекте по прогнозированию успеваемости студентов."
+    },
+
+    "languages": {
+      "kicker": "Коммуникация",
+      "title": "Языковые навыки",
+      "kk": "Казахский язык",
+      "ru": "Русский язык",
+      "en": "Английский язык",
+      "fluent": "Свободное владение",
+      "note": "Свободно владею казахским, русским и английским языками, что позволяет мне работать с международными образовательными ресурсами, технической документацией и взаимодействовать с людьми из разных культур."
+    },
+
+    "focus": {
+      "kicker": "Текущее направление развития",
+      "title": "Веб-разработка",
+      "desc": "В настоящее время уделяю особое внимание разработке современных веб-приложений, интеграции frontend и backend, работе с REST API, проектированию пользовательских интерфейсов и созданию удобного цифрового опыта.",
+      "responsive": "Адаптивный дизайн",
+      "cta": "Посмотреть проекты"
+    }
+  };
+
+
+  // Updated Skills page — English translations
+  window.TRANSLATIONS.en.skills = {
+    "kicker": "Section 02",
+    "title": "Tools and Directions",
+    "lead": "My skills bring together programming, interactive application development and digital creativity. I aim to apply technical knowledge to create functional and visually engaging digital products.",
+
+    "applied": "Applied in Projects",
+
+    "programming": {
+      "title": "Programming",
+      "desc": "Algorithmic thinking, data structures, problem-solving and object-oriented programming.",
+      "applied": "I use Python for data analysis and academic software projects."
+    },
+
+    "web": {
+      "title": "Web Development",
+      "desc": "Building responsive interfaces, interactive web applications and integrating frontend and backend systems.",
+      "applied": "I have applied Angular, TypeScript, Django and REST API technologies in academic web projects."
+    },
+
+    "game": {
+      "title": "Game Development",
+      "desc": "Developing gameplay mechanics, character animations, interactive dialogue systems and atmospheric environments.",
+      "applied": "I am developing my individual game project WARD 0 using Unity and C#."
+    },
+
+    "tools": {
+      "title": "Databases and Development Tools",
+      "desc": "Working with relational databases, SQL queries, version control systems and collaborative development tools.",
+      "applied": "I use Git and GitHub for project management, code integration and collaborative development."
+    },
+
+    "creative": {
+      "title": "Creative Skills",
+      "desc": "Character design, artistic composition, digital illustration and visual storytelling.",
+      "illustration": "Digital Illustration",
+      "visualDesign": "Visual Design",
+      "storytelling": "Visual Storytelling",
+      "applied": "I apply my creative skills to digital illustrations and the visual development of game projects."
+    },
+
+    "analytics": {
+      "title": "Data Analytics",
+      "desc": "Data processing, statistical analysis, visualization and machine learning model evaluation.",
+      "applied": "I contributed to an academic team project focused on predicting student performance."
+    },
+
+    "languages": {
+      "kicker": "Communication",
+      "title": "Language Skills",
+      "kk": "Kazakh",
+      "ru": "Russian",
+      "en": "English",
+      "fluent": "Fluent",
+      "note": "I am fluent in Kazakh, Russian and English, allowing me to work with international educational resources, technical documentation and people from diverse cultural backgrounds."
+    },
+
+    "focus": {
+      "kicker": "Current Learning Focus",
+      "title": "Web Development",
+      "desc": "My current focus is on modern web application development, frontend and backend integration, REST APIs, user interface design and creating intuitive digital experiences.",
+      "responsive": "Responsive Design",
+      "cta": "Explore Projects"
+    }
+  };
+
+
+  // Updated Skills page metadata
+  window.TRANSLATIONS.kk.meta.skills.description =
+    "Бағдарламалау, веб-әзірлеу, ойын әзірлеу, деректерді талдау, шығармашылық және тілдік дағдылар.";
+
+  window.TRANSLATIONS.ru.meta.skills.description =
+    "Программирование, веб-разработка, разработка игр, анализ данных, творческие и языковые навыки.";
+
+  window.TRANSLATIONS.en.meta.skills.description =
+    "Programming, web development, game development, data analytics, creative and language skills.";
+
+
+  // Language configuration
+  window.SUPPORTED_LANGS = ['kk', 'ru', 'en'];
   window.DEFAULT_LANG = 'kk';
 })();

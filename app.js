@@ -334,6 +334,52 @@ import './translations.js';
     });
   }
 
+  /* ---------- Copy email (Home contact card) ---------- */
+
+  var copyTimer = null;
+
+  function copyText(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function (resolve, reject) {
+      var area = document.createElement('textarea');
+      area.value = text;
+      area.setAttribute('readonly', '');
+      area.style.position = 'fixed';
+      area.style.opacity = '0';
+      document.body.appendChild(area);
+      area.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (error) { ok = false; }
+      document.body.removeChild(area);
+      if (ok) resolve(); else reject(new Error('copy failed'));
+    });
+  }
+
+  function initCopyEmail() {
+    var btn = document.getElementById('copyEmailBtn');
+    var label = document.getElementById('copyEmailLabel');
+    var status = document.getElementById('copyEmailStatus');
+    if (!btn || !label || !status) return;
+
+    btn.addEventListener('click', function () {
+      copyText(btn.getAttribute('data-email') || '').then(function () {
+        label.textContent = t('home.copied');
+        status.textContent = t('home.copied');
+        btn.classList.add('is-copied');
+      }, function () {
+        status.textContent = t('home.copyFail');
+      });
+      window.clearTimeout(copyTimer);
+      copyTimer = window.setTimeout(function () {
+        label.textContent = t('home.copyBtn');
+        status.textContent = '';
+        btn.classList.remove('is-copied');
+      }, 2200);
+    });
+  }
+
   /* ---------- Initialization ---------- */
 
   function init() {
@@ -345,6 +391,7 @@ import './translations.js';
     initLightbox();
     initFooterContact();
     initPrivacy();
+    initCopyEmail();
 
     var themeToggle = document.getElementById('themeToggle');
     if (themeToggle) {
